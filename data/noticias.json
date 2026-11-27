@@ -1,53 +1,53 @@
 {
-  "atualizado_em": "2026-11-20T19:21:01.088Z",
+  "atualizado_em": "2026-11-27T20:24:42.284Z",
   "canal_rural": {
     "fonte": "Canal Rural · RSS pecuária",
     "feed": "https://www.canalrural.com.br/pecuaria/feed/",
     "noticias": [
       {
-        "title": "Carne bovina perde competitividade e alta da arroba encontra resistência",
-        "link": "https://www.canalrural.com.br/opiniao-noticias/carne-bovina-perde-competitividade-e-alta-da-arroba-encontra-resistencia/",
-        "summary": "Juros altos, crédito restrito e perda de poder de compra pressionam as margens do pecuarista e limitam o espaço para novas altas do boi gordo O post Carne bovina perde competitividade e alta da arroba encontra resistênci",
-        "image": "https://imagens-cdn.canalrural.com.br/2025/11/close-de-tres-bifes-de-carne-crua-fresca-com-osso-em-papel-artesanal-branco-de-cima.jpg",
-        "publishedAt": "2026-11-19T18:59:00.000Z",
+        "title": "Arroba do boi gordo tem ligeira queda em São Paulo; veja cotações pelo país",
+        "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-tem-ligeira-queda-em-sao-paulo-veja-cotacoes-pelo-pais/",
+        "summary": "Segundo o Cepea, o Indicador do Boi Gordo Cepea/Esalq fechou esta quinta-feira (26) em R$ 396,70 O post Arroba do boi gordo tem ligeira queda em São Paulo; veja cotações pelo país apareceu primeiro em Canal Rural .",
+        "image": "https://imagens-cdn.canalrural.com.br/2024/10/eTAiN8Lp-nelore-boi-gordo-gado.jpg",
+        "publishedAt": "2026-11-27T13:19:41.000Z",
         "fonte": "Canal Rural",
-        "relevancia": 20
+        "relevancia": 15
       },
       {
-        "title": "Boi gordo: exportações e consumo doméstico dão suporte à arroba",
-        "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-exportacoes-e-consumo-domestico-dao-suporte-a-arroba/",
-        "summary": "No mercado atacadista, a entrada dos salários na economia fortalece as compras e a reposição entre atacado e varejo O post Boi gordo: exportações e consumo doméstico dão suporte à arroba apareceu primeiro em Canal Rural ",
-        "image": "https://imagens-cdn.canalrural.com.br/wp-content/uploads/novilhasGiroDoBoi.jpg",
-        "publishedAt": "2026-11-19T22:32:26.000Z",
+        "title": "Arroba do boi gordo volta a subir em SP, mas recua no mercado futuro",
+        "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-volta-a-subir-em-sp-mas-recua-no-mercado-futuro/",
+        "summary": "De acordo com dados do Cepea, o preço da arroba do boi gordo acumula alta de 1,81% em novembro no mercado paulista O post Arroba do boi gordo volta a subir em SP, mas recua no mercado futuro apareceu primeiro em Canal Ru",
+        "image": "https://imagens-cdn.canalrural.com.br/2023/12/boi-gordo-giro-do-boi.jpg",
+        "publishedAt": "2026-11-26T12:37:26.000Z",
         "fonte": "Canal Rural",
-        "relevancia": 18
+        "relevancia": 14
       },
       {
-        "title": "Preços do boi gordo voltam a apresentar alta mais consistente",
-        "link": "https://www.canalrural.com.br/pecuaria/precos-do-boi-gordo-voltam-a-apresentar-alta-mais-consistente/",
-        "summary": "No mercado atacadista, expectativa de aproximação do auge do consumo doméstico permanece no radar O post Preços do boi gordo voltam a apresentar alta mais consistente apareceu primeiro em Canal Rural .",
-        "image": "https://imagens-cdn.canalrural.com.br/2025/08/derivativos-boi-gordo.jpg",
-        "publishedAt": "2026-11-18T22:02:12.000Z",
+        "title": "Boi gordo perde força após sequência de altas e mercado entra em fase de consolidação, aponta analista",
+        "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-perde-forca-apos-sequencia-de-altas-e-mercado-entra-em-fase-de-consolidacao-aponta-analista/",
+        "summary": "Preços encontram resistência com escalas de abate mais longas, restrição de crédito e pressão dos compradores internacionais O post Boi gordo perde força após sequência de altas e mercado entra em fase de consolidação, a",
+        "image": "https://imagens-cdn.canalrural.com.br/2024/10/tkcEmI31-boi-gordo.jpg",
+        "publishedAt": "2026-11-26T23:55:23.000Z",
+        "fonte": "Canal Rural",
+        "relevancia": 10
+      },
+      {
+        "title": "Boi gordo tem preços firmes em algumas praças; veja os números do mercado do dia",
+        "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-tem-precos-firmes-em-algumas-pracas-veja-os-numeros-do-mercado-do-dia/",
+        "summary": "A expectativa, segundo consultoria, é de maior demanda na primeira quinzena de dezembro, impulsionada pelo pagamento do 13º salário O post Boi gordo tem preços firmes em algumas praças; veja os números do mercado do dia ",
+        "image": "https://imagens-cdn.canalrural.com.br/wp-content/uploads/boi-gordo-mt.jpg",
+        "publishedAt": "2026-11-26T22:49:27.000Z",
+        "fonte": "Canal Rural",
+        "relevancia": 10
+      },
+      {
+        "title": "ABIEC rebate fala de Macron sobre carne bovina brasileira",
+        "link": "https://www.canalrural.com.br/pecuaria/abiec-rebate-fala-de-macron-sobre-carne-bovina-brasileira/",
+        "summary": "Entidade atribui restrição europeia a exigências regulatórias sobre antimicrobianos e critica o que classifica como medida política e protecionista. O post ABIEC rebate fala de Macron sobre carne bovina brasileira aparec",
+        "image": "https://imagens-cdn.canalrural.com.br/2026/10/china-suspende-importacoes-de-carne-bovina-de-unidade-da-mbrf-em-promissao.png",
+        "publishedAt": "2026-11-26T14:35:53.000Z",
         "fonte": "Canal Rural",
         "relevancia": 8
-      },
-      {
-        "title": "Boi gordo alcança maior preço real desde 1994, aponta Cepea",
-        "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-alcanca-maior-preco-real-desde-1994-aponta-cepea/",
-        "summary": "Segundo o centro de estudos, a média parcial de novembro registra um novo recorde real da série histórica iniciada em 1994 O post Boi gordo alcança maior preço real desde 1994, aponta Cepea apareceu primeiro em Canal Rur",
-        "image": "https://imagens-cdn.canalrural.com.br/wp-content/uploads/boi-gordo-mt.jpg",
-        "publishedAt": "2026-11-19T12:04:17.000Z",
-        "fonte": "Canal Rural",
-        "relevancia": 7
-      },
-      {
-        "title": "Abate de bovinos recua 13,4% no terceiro trimestre de 2026, diz IBGE",
-        "link": "https://www.canalrural.com.br/pecuaria/abate-de-bovinos-recua-134-no-terceiro-trimestre-de-2026-diz-ibge/",
-        "summary": "Prévia do instituto também mostra avanço no abate de suínos e frangos na comparação anual e frente ao trimestre anterior. O post Abate de bovinos recua 13,4% no terceiro trimestre de 2026, diz IBGE apareceu primeiro em C",
-        "image": "https://imagens-cdn.canalrural.com.br/2025/09/bovinos_confinamento_foto_Reproducao_11.07.2025-2.jpg",
-        "publishedAt": "2026-11-19T12:28:02.000Z",
-        "fonte": "Canal Rural",
-        "relevancia": 5
       }
     ]
   },
@@ -56,114 +56,110 @@
     "feed": "https://www.embrapa.br/noticias-rss",
     "noticias": [
       {
-        "title": "Prosa Rural - Novo espaçamento e número de estipes para elevar produção de açaí irrigado",
-        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150322845/prosa-rural---novo-espacamento-e-numero-de-estipes-para-elevar-producao-de-acai-irrigado",
-        "summary": "Agricultura familiar · Agroindústria · Biodiversidade · Produção vegetal · Manejo de Recursos Hídricos",
-        "image": "https://www.embrapa.br/documents/1354337/0/Espa%C3%A7amento_de_estipes_de_a%C3%A7a%C3%AD+.jpg+%281%29.jpeg/cb2b4203-c707-ddca-6358-19a1fd6a9d4d?version=1.0&t=1795008948963",
-        "publishedAt": "2026-11-20T12:00:00.000Z",
+        "title": "Secretária nacional de Aquicultura conhece equipes e estruturas de pesquisa em SE",
+        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150640594/secretaria-nacional-de-aquicultura-conhece-equipes-e-estruturas-de-pesquisa-em-se",
+        "summary": "Pesca e aquicultura",
+        "image": "https://www.embrapa.br/image/journal/article?img_id=150640595&t=1795809791982",
+        "publishedAt": "2026-11-27T12:00:00.000Z",
         "fonte": "Embrapa",
         "tags": [
-          "Agricultura familiar",
-          "Agroindústria",
-          "Biodiversidade",
-          "Produção vegetal",
-          "Manejo de Recursos Hídricos"
+          "Pesca e aquicultura"
         ],
         "relevancia": 3
       },
       {
-        "title": "Intercâmbio articula ações emergenciais para leite no sertão sergipano",
-        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150387220/intercambio-articula-acoes-emergenciais-para-leite-no-sertao-sergipano",
-        "summary": "Mudanças climáticas",
-        "image": "https://www.embrapa.br/image/journal/article?img_id=150387221&t=1795141421847",
-        "publishedAt": "2026-11-19T12:00:00.000Z",
+        "title": "Embrapa lança curso on-line sobre o uso de dados da cadeia produtiva do trigo",
+        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150638174/embrapa-lanca-curso-on-line-sobre-o-uso-de-dados-da-cadeia-produtiva-do-trigo",
+        "summary": "Geotecnologia · Gestão Estratégica · Produção vegetal · Transferência de Tecnologia · Gestão ambiental e territorial",
+        "image": "https://www.embrapa.br/documents/d/territorial/trigo_joseaniantunes2-jpg?download=true",
+        "publishedAt": "2026-11-27T12:00:00.000Z",
         "fonte": "Embrapa",
         "tags": [
-          "Mudanças climáticas"
+          "Geotecnologia",
+          "Gestão Estratégica",
+          "Produção vegetal",
+          "Transferência de Tecnologia",
+          "Gestão ambiental e territorial"
         ],
-        "relevancia": 1
+        "relevancia": 3
       },
       {
-        "title": "Tecnologias para a cafeicultura de montanha são destaque durante evento em Caconde",
-        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150385850/tecnologias-para-a-cafeicultura-de-montanha-sao-destaque-durante-evento-em-caconde",
-        "summary": "Agricultura familiar",
-        "image": null,
-        "publishedAt": "2026-11-19T12:00:00.000Z",
-        "fonte": "Embrapa",
-        "tags": [
-          "Agricultura familiar"
-        ],
-        "relevancia": 1
-      },
-      {
-        "title": "Técnica usada no agro integra Centro de Ciência pioneiro para analisar o esgoto de São Carlos",
-        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150379812/tecnica-usada-no-agro-integra-centro-de-ciencia-pioneiro-para-analisar-o-esgoto-de-sao-carlos",
-        "summary": "Pesquisa, Desenvolvimento e Inovação",
-        "image": null,
-        "publishedAt": "2026-11-19T12:00:00.000Z",
-        "fonte": "Embrapa",
-        "tags": [
-          "Pesquisa, Desenvolvimento e Inovação"
-        ],
-        "relevancia": 1
-      },
-      {
-        "title": "Embrapa apresenta seleções promissoras e cultivares na Festa Municipal do Pêssego de Pelotas",
-        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150372620/embrapa-apresenta-selecoes-promissoras-e-cultivares-na-festa-municipal-do-pessego-de-pelotas",
+        "title": "Oficina ensina técnicas de desidratação para agregar valor a produtos agroflorestais",
+        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150635576/oficina-ensina-tecnicas-de-desidratacao-para-agregar-valor-a-produtos-agroflorestais",
         "summary": "",
-        "image": "https://www.embrapa.br/documents/1354346/84065225/Safra+P%C3%AAssego+2026+lanzetta.jpg/f5c89411-3ff1-2366-ee11-cc772f530087?version=1.0&t=1795107152083",
-        "publishedAt": "2026-11-19T12:00:00.000Z",
+        "image": "https://www.embrapa.br/documents/1355145/92982228/OficinaChaGeleiasOtima.jpg/85bf68c6-e94e-3924-37c0-77710acb0dae?version=1.0&t=1795801995209",
+        "publishedAt": "2026-11-27T12:00:00.000Z",
         "fonte": "Embrapa",
         "tags": [],
-        "relevancia": 1
+        "relevancia": 3
+      },
+      {
+        "title": "Embrapa Café fortalece conexões na SIC 2026",
+        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150635050/embrapa-cafe-fortalece-conexoes-na-sic-2026",
+        "summary": "",
+        "image": "https://www.embrapa.br/documents/1355737/0/Embrapa+Caf%C3%A9+Sic+%281%29.jpg/df8bf5c5-e211-ed17-ace2-f51b23a16025?version=1.0&t=1795801273908",
+        "publishedAt": "2026-11-27T12:00:00.000Z",
+        "fonte": "Embrapa",
+        "tags": [],
+        "relevancia": 3
+      },
+      {
+        "title": "Workshop reúne rede nacional da Embrapa para fortalecer conservação da agrobiodiversidade",
+        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150632200/workshop-reune-rede-nacional-da-embrapa-para-fortalecer-conservacao-da-agrobiodiversidade",
+        "summary": "",
+        "image": "https://www.embrapa.br/documents/1355163/150632096/Workshop.jpeg/5bc55ea8-6e3e-3c2a-d8fa-2e8cac9a2075?version=1.0&t=1795798456218",
+        "publishedAt": "2026-11-27T12:00:00.000Z",
+        "fonte": "Embrapa",
+        "tags": [],
+        "relevancia": 3
       }
     ]
   },
   "noticias": [
     {
-      "title": "Carne bovina perde competitividade e alta da arroba encontra resistência",
-      "link": "https://www.canalrural.com.br/opiniao-noticias/carne-bovina-perde-competitividade-e-alta-da-arroba-encontra-resistencia/",
-      "summary": "Juros altos, crédito restrito e perda de poder de compra pressionam as margens do pecuarista e limitam o espaço para novas altas do boi gordo O post Carne bovina perde competitividade e alta da arroba encontra resistênci",
-      "image": "https://imagens-cdn.canalrural.com.br/2025/11/close-de-tres-bifes-de-carne-crua-fresca-com-osso-em-papel-artesanal-branco-de-cima.jpg",
-      "publishedAt": "2026-11-19T18:59:00.000Z",
+      "title": "Arroba do boi gordo tem ligeira queda em São Paulo; veja cotações pelo país",
+      "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-tem-ligeira-queda-em-sao-paulo-veja-cotacoes-pelo-pais/",
+      "summary": "Segundo o Cepea, o Indicador do Boi Gordo Cepea/Esalq fechou esta quinta-feira (26) em R$ 396,70 O post Arroba do boi gordo tem ligeira queda em São Paulo; veja cotações pelo país apareceu primeiro em Canal Rural .",
+      "image": "https://imagens-cdn.canalrural.com.br/2024/10/eTAiN8Lp-nelore-boi-gordo-gado.jpg",
+      "publishedAt": "2026-11-27T13:19:41.000Z",
       "fonte": "Canal Rural",
-      "relevancia": 20
+      "relevancia": 15
     },
     {
-      "title": "Boi gordo: exportações e consumo doméstico dão suporte à arroba",
-      "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-exportacoes-e-consumo-domestico-dao-suporte-a-arroba/",
-      "summary": "No mercado atacadista, a entrada dos salários na economia fortalece as compras e a reposição entre atacado e varejo O post Boi gordo: exportações e consumo doméstico dão suporte à arroba apareceu primeiro em Canal Rural ",
-      "image": "https://imagens-cdn.canalrural.com.br/wp-content/uploads/novilhasGiroDoBoi.jpg",
-      "publishedAt": "2026-11-19T22:32:26.000Z",
+      "title": "Arroba do boi gordo volta a subir em SP, mas recua no mercado futuro",
+      "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-volta-a-subir-em-sp-mas-recua-no-mercado-futuro/",
+      "summary": "De acordo com dados do Cepea, o preço da arroba do boi gordo acumula alta de 1,81% em novembro no mercado paulista O post Arroba do boi gordo volta a subir em SP, mas recua no mercado futuro apareceu primeiro em Canal Ru",
+      "image": "https://imagens-cdn.canalrural.com.br/2023/12/boi-gordo-giro-do-boi.jpg",
+      "publishedAt": "2026-11-26T12:37:26.000Z",
       "fonte": "Canal Rural",
-      "relevancia": 18
+      "relevancia": 14
     },
     {
-      "title": "Preços do boi gordo voltam a apresentar alta mais consistente",
-      "link": "https://www.canalrural.com.br/pecuaria/precos-do-boi-gordo-voltam-a-apresentar-alta-mais-consistente/",
-      "summary": "No mercado atacadista, expectativa de aproximação do auge do consumo doméstico permanece no radar O post Preços do boi gordo voltam a apresentar alta mais consistente apareceu primeiro em Canal Rural .",
-      "image": "https://imagens-cdn.canalrural.com.br/2025/08/derivativos-boi-gordo.jpg",
-      "publishedAt": "2026-11-18T22:02:12.000Z",
+      "title": "Boi gordo perde força após sequência de altas e mercado entra em fase de consolidação, aponta analista",
+      "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-perde-forca-apos-sequencia-de-altas-e-mercado-entra-em-fase-de-consolidacao-aponta-analista/",
+      "summary": "Preços encontram resistência com escalas de abate mais longas, restrição de crédito e pressão dos compradores internacionais O post Boi gordo perde força após sequência de altas e mercado entra em fase de consolidação, a",
+      "image": "https://imagens-cdn.canalrural.com.br/2024/10/tkcEmI31-boi-gordo.jpg",
+      "publishedAt": "2026-11-26T23:55:23.000Z",
+      "fonte": "Canal Rural",
+      "relevancia": 10
+    },
+    {
+      "title": "Boi gordo tem preços firmes em algumas praças; veja os números do mercado do dia",
+      "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-tem-precos-firmes-em-algumas-pracas-veja-os-numeros-do-mercado-do-dia/",
+      "summary": "A expectativa, segundo consultoria, é de maior demanda na primeira quinzena de dezembro, impulsionada pelo pagamento do 13º salário O post Boi gordo tem preços firmes em algumas praças; veja os números do mercado do dia ",
+      "image": "https://imagens-cdn.canalrural.com.br/wp-content/uploads/boi-gordo-mt.jpg",
+      "publishedAt": "2026-11-26T22:49:27.000Z",
+      "fonte": "Canal Rural",
+      "relevancia": 10
+    },
+    {
+      "title": "ABIEC rebate fala de Macron sobre carne bovina brasileira",
+      "link": "https://www.canalrural.com.br/pecuaria/abiec-rebate-fala-de-macron-sobre-carne-bovina-brasileira/",
+      "summary": "Entidade atribui restrição europeia a exigências regulatórias sobre antimicrobianos e critica o que classifica como medida política e protecionista. O post ABIEC rebate fala de Macron sobre carne bovina brasileira aparec",
+      "image": "https://imagens-cdn.canalrural.com.br/2026/10/china-suspende-importacoes-de-carne-bovina-de-unidade-da-mbrf-em-promissao.png",
+      "publishedAt": "2026-11-26T14:35:53.000Z",
       "fonte": "Canal Rural",
       "relevancia": 8
-    },
-    {
-      "title": "Boi gordo alcança maior preço real desde 1994, aponta Cepea",
-      "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-alcanca-maior-preco-real-desde-1994-aponta-cepea/",
-      "summary": "Segundo o centro de estudos, a média parcial de novembro registra um novo recorde real da série histórica iniciada em 1994 O post Boi gordo alcança maior preço real desde 1994, aponta Cepea apareceu primeiro em Canal Rur",
-      "image": "https://imagens-cdn.canalrural.com.br/wp-content/uploads/boi-gordo-mt.jpg",
-      "publishedAt": "2026-11-19T12:04:17.000Z",
-      "fonte": "Canal Rural",
-      "relevancia": 7
-    },
-    {
-      "title": "Abate de bovinos recua 13,4% no terceiro trimestre de 2026, diz IBGE",
-      "link": "https://www.canalrural.com.br/pecuaria/abate-de-bovinos-recua-134-no-terceiro-trimestre-de-2026-diz-ibge/",
-      "summary": "Prévia do instituto também mostra avanço no abate de suínos e frangos na comparação anual e frente ao trimestre anterior. O post Abate de bovinos recua 13,4% no terceiro trimestre de 2026, diz IBGE apareceu primeiro em C",
-      "image": "https://imagens-cdn.canalrural.com.br/2025/09/bovinos_confinamento_foto_Reproducao_11.07.2025-2.jpg",
-      "publishedAt": "2026-11-19T12:28:02.000Z",
-      "fonte": "Canal Rural",
-      "relevancia": 5
     }
   ],
   "fonte": "Canal Rural · RSS pecuária",

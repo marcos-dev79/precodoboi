@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-11-20T19:20:36.341Z",
+  "atualizado_em": "2026-11-27T20:24:39.512Z",
   "fonte": "CEPEA/ESALQ · NoticiasAgricolas · Scot Consultoria",
   "licenca": "CC-BY-4.0 · atribuicao AgroDoc AI",
   "referencia_cepea_sp": 392,
   "media_nacional": {
-    "preco_arroba": 378.75
+    "preco_arroba": 379.19
   },
   "estados": [
     {
@@ -24,20 +24,20 @@
       "praca": "SP"
     },
     {
+      "uf": "MG",
+      "nome": "Minas Gerais",
+      "regiao": "Sudeste",
+      "preco_arroba": 397,
+      "origem": "api",
+      "praca": "MG"
+    },
+    {
       "uf": "RJ",
       "nome": "Rio de Janeiro",
       "regiao": "Sudeste",
       "preco_arroba": 395.92,
       "origem": "estimado",
       "praca": "estimativa regional (Sudeste)"
-    },
-    {
-      "uf": "MG",
-      "nome": "Minas Gerais",
-      "regiao": "Sudeste",
-      "preco_arroba": 395,
-      "origem": "api",
-      "praca": "MG"
     },
     {
       "uf": "MS",
@@ -48,6 +48,14 @@
       "praca": "MS"
     },
     {
+      "uf": "PA",
+      "nome": "Pará",
+      "regiao": "Norte",
+      "preco_arroba": 392,
+      "origem": "api",
+      "praca": "PA"
+    },
+    {
       "uf": "GO",
       "nome": "Goiás",
       "regiao": "Centro-Oeste",
@@ -56,12 +64,12 @@
       "praca": "GO"
     },
     {
-      "uf": "PA",
-      "nome": "Pará",
+      "uf": "TO",
+      "nome": "Tocantins",
       "regiao": "Norte",
       "preco_arroba": 390,
       "origem": "api",
-      "praca": "PA"
+      "praca": "TO"
     },
     {
       "uf": "ES",
@@ -80,12 +88,12 @@
       "praca": "estimativa regional (Sul)"
     },
     {
-      "uf": "TO",
-      "nome": "Tocantins",
-      "regiao": "Norte",
-      "preco_arroba": 387,
+      "uf": "MT",
+      "nome": "Mato Grosso",
+      "regiao": "Centro-Oeste",
+      "preco_arroba": 385,
       "origem": "api",
-      "praca": "TO"
+      "praca": "MT"
     },
     {
       "uf": "RS",
@@ -102,14 +110,6 @@
       "preco_arroba": 380.24,
       "origem": "estimado",
       "praca": "estimativa regional (Centro-Oeste)"
-    },
-    {
-      "uf": "MT",
-      "nome": "Mato Grosso",
-      "regiao": "Centro-Oeste",
-      "preco_arroba": 380,
-      "origem": "api",
-      "praca": "MT"
     },
     {
       "uf": "RO",
