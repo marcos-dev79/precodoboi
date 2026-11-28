@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-27T20:24:42.284Z",
+  "atualizado_em": "2026-11-28T19:13:44.655Z",
   "canal_rural": {
     "fonte": "Canal Rural · RSS pecuária",
     "feed": "https://www.canalrural.com.br/pecuaria/feed/",
@@ -11,16 +11,25 @@
         "image": "https://imagens-cdn.canalrural.com.br/2024/10/eTAiN8Lp-nelore-boi-gordo-gado.jpg",
         "publishedAt": "2026-11-27T13:19:41.000Z",
         "fonte": "Canal Rural",
-        "relevancia": 15
+        "relevancia": 13
       },
       {
-        "title": "Arroba do boi gordo volta a subir em SP, mas recua no mercado futuro",
-        "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-volta-a-subir-em-sp-mas-recua-no-mercado-futuro/",
-        "summary": "De acordo com dados do Cepea, o preço da arroba do boi gordo acumula alta de 1,81% em novembro no mercado paulista O post Arroba do boi gordo volta a subir em SP, mas recua no mercado futuro apareceu primeiro em Canal Ru",
-        "image": "https://imagens-cdn.canalrural.com.br/2023/12/boi-gordo-giro-do-boi.jpg",
-        "publishedAt": "2026-11-26T12:37:26.000Z",
+        "title": "Brasil deve ampliar liderança mundial nas exportações de carne bovina em 2027, aponta pesquisa",
+        "link": "https://www.canalrural.com.br/pecuaria/brasil-deve-ampliar-lideranca-mundial-nas-exportacoes-de-carne-bovina-em-2027-aponta-pesquisa/",
+        "summary": "Estudo de universidade dos Estados Unidos projeta avanço dos embarques brasileiros mesmo diante da estagnação da produção mundial de carne bovina O post Brasil deve ampliar liderança mundial nas exportações de carne bovi",
+        "image": "https://imagens-cdn.canalrural.com.br/wp-content/uploads/carneMapa.jpeg",
+        "publishedAt": "2026-11-28T14:22:12.000Z",
         "fonte": "Canal Rural",
-        "relevancia": 14
+        "relevancia": 12
+      },
+      {
+        "title": "Boi gordo: negócios ficam travados, mas preços seguem firmes no Brasil",
+        "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-negocios-ficam-travados-mas-precos-seguem-firmes-no-brasil/",
+        "summary": "Mercado físico registra estabilidade na maioria das praças, enquanto expectativa para dezembro é de melhora do consumo com o pagamento do 13º salário O post Boi gordo: negócios ficam travados, mas preços seguem firmes no",
+        "image": "https://imagens-cdn.canalrural.com.br/2024/10/c0G9b2RR-Captura-de-Tela-2018-06-21-às-13.43.20.png",
+        "publishedAt": "2026-11-27T22:24:27.000Z",
+        "fonte": "Canal Rural",
+        "relevancia": 10
       },
       {
         "title": "Boi gordo perde força após sequência de altas e mercado entra em fase de consolidação, aponta analista",
@@ -29,7 +38,7 @@
         "image": "https://imagens-cdn.canalrural.com.br/2024/10/tkcEmI31-boi-gordo.jpg",
         "publishedAt": "2026-11-26T23:55:23.000Z",
         "fonte": "Canal Rural",
-        "relevancia": 10
+        "relevancia": 8
       },
       {
         "title": "Boi gordo tem preços firmes em algumas praças; veja os números do mercado do dia",
@@ -37,15 +46,6 @@
         "summary": "A expectativa, segundo consultoria, é de maior demanda na primeira quinzena de dezembro, impulsionada pelo pagamento do 13º salário O post Boi gordo tem preços firmes em algumas praças; veja os números do mercado do dia ",
         "image": "https://imagens-cdn.canalrural.com.br/wp-content/uploads/boi-gordo-mt.jpg",
         "publishedAt": "2026-11-26T22:49:27.000Z",
-        "fonte": "Canal Rural",
-        "relevancia": 10
-      },
-      {
-        "title": "ABIEC rebate fala de Macron sobre carne bovina brasileira",
-        "link": "https://www.canalrural.com.br/pecuaria/abiec-rebate-fala-de-macron-sobre-carne-bovina-brasileira/",
-        "summary": "Entidade atribui restrição europeia a exigências regulatórias sobre antimicrobianos e critica o que classifica como medida política e protecionista. O post ABIEC rebate fala de Macron sobre carne bovina brasileira aparec",
-        "image": "https://imagens-cdn.canalrural.com.br/2026/10/china-suspende-importacoes-de-carne-bovina-de-unidade-da-mbrf-em-promissao.png",
-        "publishedAt": "2026-11-26T14:35:53.000Z",
         "fonte": "Canal Rural",
         "relevancia": 8
       }
@@ -56,6 +56,28 @@
     "feed": "https://www.embrapa.br/noticias-rss",
     "noticias": [
       {
+        "title": "Bioanálise de Solos vence troféu Seriema 2026 na categoria Inovação",
+        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150674936/bioanalise-de-solos-vence-trofeu-seriema-2026-na-categoria-inovacao",
+        "summary": "Pesquisa, Desenvolvimento e Inovação",
+        "image": "https://www.embrapa.br/documents/d/cerrados/novo-jpg?download=true",
+        "publishedAt": "2026-11-28T12:00:00.000Z",
+        "fonte": "Embrapa",
+        "tags": [
+          "Pesquisa, Desenvolvimento e Inovação"
+        ],
+        "relevancia": 3
+      },
+      {
+        "title": "Acordo operacionaliza unidade para pesquisa em agricultura espacial",
+        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150642742/acordo-operacionaliza-unidade-para-pesquisa-em-agricultura-espacial",
+        "summary": "",
+        "image": "https://www.embrapa.br/image/journal/article?img_id=150642743&t=1795814066530",
+        "publishedAt": "2026-11-27T12:00:00.000Z",
+        "fonte": "Embrapa",
+        "tags": [],
+        "relevancia": 1
+      },
+      {
         "title": "Secretária nacional de Aquicultura conhece equipes e estruturas de pesquisa em SE",
         "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150640594/secretaria-nacional-de-aquicultura-conhece-equipes-e-estruturas-de-pesquisa-em-se",
         "summary": "Pesca e aquicultura",
@@ -65,7 +87,7 @@
         "tags": [
           "Pesca e aquicultura"
         ],
-        "relevancia": 3
+        "relevancia": 1
       },
       {
         "title": "Embrapa lança curso on-line sobre o uso de dados da cadeia produtiva do trigo",
@@ -81,7 +103,7 @@
           "Transferência de Tecnologia",
           "Gestão ambiental e territorial"
         ],
-        "relevancia": 3
+        "relevancia": 1
       },
       {
         "title": "Oficina ensina técnicas de desidratação para agregar valor a produtos agroflorestais",
@@ -91,27 +113,7 @@
         "publishedAt": "2026-11-27T12:00:00.000Z",
         "fonte": "Embrapa",
         "tags": [],
-        "relevancia": 3
-      },
-      {
-        "title": "Embrapa Café fortalece conexões na SIC 2026",
-        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150635050/embrapa-cafe-fortalece-conexoes-na-sic-2026",
-        "summary": "",
-        "image": "https://www.embrapa.br/documents/1355737/0/Embrapa+Caf%C3%A9+Sic+%281%29.jpg/df8bf5c5-e211-ed17-ace2-f51b23a16025?version=1.0&t=1795801273908",
-        "publishedAt": "2026-11-27T12:00:00.000Z",
-        "fonte": "Embrapa",
-        "tags": [],
-        "relevancia": 3
-      },
-      {
-        "title": "Workshop reúne rede nacional da Embrapa para fortalecer conservação da agrobiodiversidade",
-        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150632200/workshop-reune-rede-nacional-da-embrapa-para-fortalecer-conservacao-da-agrobiodiversidade",
-        "summary": "",
-        "image": "https://www.embrapa.br/documents/1355163/150632096/Workshop.jpeg/5bc55ea8-6e3e-3c2a-d8fa-2e8cac9a2075?version=1.0&t=1795798456218",
-        "publishedAt": "2026-11-27T12:00:00.000Z",
-        "fonte": "Embrapa",
-        "tags": [],
-        "relevancia": 3
+        "relevancia": 1
       }
     ]
   },
@@ -123,16 +125,25 @@
       "image": "https://imagens-cdn.canalrural.com.br/2024/10/eTAiN8Lp-nelore-boi-gordo-gado.jpg",
       "publishedAt": "2026-11-27T13:19:41.000Z",
       "fonte": "Canal Rural",
-      "relevancia": 15
+      "relevancia": 13
     },
     {
-      "title": "Arroba do boi gordo volta a subir em SP, mas recua no mercado futuro",
-      "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-volta-a-subir-em-sp-mas-recua-no-mercado-futuro/",
-      "summary": "De acordo com dados do Cepea, o preço da arroba do boi gordo acumula alta de 1,81% em novembro no mercado paulista O post Arroba do boi gordo volta a subir em SP, mas recua no mercado futuro apareceu primeiro em Canal Ru",
-      "image": "https://imagens-cdn.canalrural.com.br/2023/12/boi-gordo-giro-do-boi.jpg",
-      "publishedAt": "2026-11-26T12:37:26.000Z",
+      "title": "Brasil deve ampliar liderança mundial nas exportações de carne bovina em 2027, aponta pesquisa",
+      "link": "https://www.canalrural.com.br/pecuaria/brasil-deve-ampliar-lideranca-mundial-nas-exportacoes-de-carne-bovina-em-2027-aponta-pesquisa/",
+      "summary": "Estudo de universidade dos Estados Unidos projeta avanço dos embarques brasileiros mesmo diante da estagnação da produção mundial de carne bovina O post Brasil deve ampliar liderança mundial nas exportações de carne bovi",
+      "image": "https://imagens-cdn.canalrural.com.br/wp-content/uploads/carneMapa.jpeg",
+      "publishedAt": "2026-11-28T14:22:12.000Z",
       "fonte": "Canal Rural",
-      "relevancia": 14
+      "relevancia": 12
+    },
+    {
+      "title": "Boi gordo: negócios ficam travados, mas preços seguem firmes no Brasil",
+      "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-negocios-ficam-travados-mas-precos-seguem-firmes-no-brasil/",
+      "summary": "Mercado físico registra estabilidade na maioria das praças, enquanto expectativa para dezembro é de melhora do consumo com o pagamento do 13º salário O post Boi gordo: negócios ficam travados, mas preços seguem firmes no",
+      "image": "https://imagens-cdn.canalrural.com.br/2024/10/c0G9b2RR-Captura-de-Tela-2018-06-21-às-13.43.20.png",
+      "publishedAt": "2026-11-27T22:24:27.000Z",
+      "fonte": "Canal Rural",
+      "relevancia": 10
     },
     {
       "title": "Boi gordo perde força após sequência de altas e mercado entra em fase de consolidação, aponta analista",
@@ -141,7 +152,7 @@
       "image": "https://imagens-cdn.canalrural.com.br/2024/10/tkcEmI31-boi-gordo.jpg",
       "publishedAt": "2026-11-26T23:55:23.000Z",
       "fonte": "Canal Rural",
-      "relevancia": 10
+      "relevancia": 8
     },
     {
       "title": "Boi gordo tem preços firmes em algumas praças; veja os números do mercado do dia",
@@ -149,15 +160,6 @@
       "summary": "A expectativa, segundo consultoria, é de maior demanda na primeira quinzena de dezembro, impulsionada pelo pagamento do 13º salário O post Boi gordo tem preços firmes em algumas praças; veja os números do mercado do dia ",
       "image": "https://imagens-cdn.canalrural.com.br/wp-content/uploads/boi-gordo-mt.jpg",
       "publishedAt": "2026-11-26T22:49:27.000Z",
-      "fonte": "Canal Rural",
-      "relevancia": 10
-    },
-    {
-      "title": "ABIEC rebate fala de Macron sobre carne bovina brasileira",
-      "link": "https://www.canalrural.com.br/pecuaria/abiec-rebate-fala-de-macron-sobre-carne-bovina-brasileira/",
-      "summary": "Entidade atribui restrição europeia a exigências regulatórias sobre antimicrobianos e critica o que classifica como medida política e protecionista. O post ABIEC rebate fala de Macron sobre carne bovina brasileira aparec",
-      "image": "https://imagens-cdn.canalrural.com.br/2026/10/china-suspende-importacoes-de-carne-bovina-de-unidade-da-mbrf-em-promissao.png",
-      "publishedAt": "2026-11-26T14:35:53.000Z",
       "fonte": "Canal Rural",
       "relevancia": 8
     }
