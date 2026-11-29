@@ -1,9 +1,18 @@
 {
-  "atualizado_em": "2026-11-28T19:13:44.655Z",
+  "atualizado_em": "2026-11-29T19:38:37.933Z",
   "canal_rural": {
     "fonte": "Canal Rural · RSS pecuária",
     "feed": "https://www.canalrural.com.br/pecuaria/feed/",
     "noticias": [
+      {
+        "title": "Boi gordo fecha novembro em alta e 13º salário deve aquecer demanda por carne bovina em dezembro",
+        "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-registra-valorizacao-em-novembro-e-consultoria-mantem-perspectiva-positiva-para-dezembro/",
+        "summary": "Segundo consultoria, o pagamento do 13º salário e as festas de fim de ano devem favorecer o consumo de carne bovina e sustentar o mercado em dezembro O post Boi gordo fecha novembro em alta e 13º salário deve aquecer dem",
+        "image": "https://imagens-cdn.canalrural.com.br/2024/10/sAn0leu0-semagro-ms-02.jpg",
+        "publishedAt": "2026-11-28T21:08:40.000Z",
+        "fonte": "Canal Rural",
+        "relevancia": 17
+      },
       {
         "title": "Arroba do boi gordo tem ligeira queda em São Paulo; veja cotações pelo país",
         "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-tem-ligeira-queda-em-sao-paulo-veja-cotacoes-pelo-pais/",
@@ -11,7 +20,7 @@
         "image": "https://imagens-cdn.canalrural.com.br/2024/10/eTAiN8Lp-nelore-boi-gordo-gado.jpg",
         "publishedAt": "2026-11-27T13:19:41.000Z",
         "fonte": "Canal Rural",
-        "relevancia": 13
+        "relevancia": 12
       },
       {
         "title": "Brasil deve ampliar liderança mundial nas exportações de carne bovina em 2027, aponta pesquisa",
@@ -20,7 +29,16 @@
         "image": "https://imagens-cdn.canalrural.com.br/wp-content/uploads/carneMapa.jpeg",
         "publishedAt": "2026-11-28T14:22:12.000Z",
         "fonte": "Canal Rural",
-        "relevancia": 12
+        "relevancia": 10
+      },
+      {
+        "title": "Pastagem degradada? Veja como financiar a recuperação da área",
+        "link": "https://www.canalrural.com.br/pecuaria/pastagem-degradada-veja-como-financiar-a-recuperacao-da-area/",
+        "summary": "Crédito rural oferece alternativas para reformar pastos e melhorar a produtividade da pecuária; taxas de juros e prazos variam conforme a linha escolhida O post Pastagem degradada? Veja como financiar a recuperação da ár",
+        "image": "https://imagens-cdn.canalrural.com.br/wp-content/uploads/pastagens-degradadas-pastagem-degradada.jpg",
+        "publishedAt": "2026-11-28T20:49:58.000Z",
+        "fonte": "Canal Rural",
+        "relevancia": 8
       },
       {
         "title": "Boi gordo: negócios ficam travados, mas preços seguem firmes no Brasil",
@@ -28,24 +46,6 @@
         "summary": "Mercado físico registra estabilidade na maioria das praças, enquanto expectativa para dezembro é de melhora do consumo com o pagamento do 13º salário O post Boi gordo: negócios ficam travados, mas preços seguem firmes no",
         "image": "https://imagens-cdn.canalrural.com.br/2024/10/c0G9b2RR-Captura-de-Tela-2018-06-21-às-13.43.20.png",
         "publishedAt": "2026-11-27T22:24:27.000Z",
-        "fonte": "Canal Rural",
-        "relevancia": 10
-      },
-      {
-        "title": "Boi gordo perde força após sequência de altas e mercado entra em fase de consolidação, aponta analista",
-        "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-perde-forca-apos-sequencia-de-altas-e-mercado-entra-em-fase-de-consolidacao-aponta-analista/",
-        "summary": "Preços encontram resistência com escalas de abate mais longas, restrição de crédito e pressão dos compradores internacionais O post Boi gordo perde força após sequência de altas e mercado entra em fase de consolidação, a",
-        "image": "https://imagens-cdn.canalrural.com.br/2024/10/tkcEmI31-boi-gordo.jpg",
-        "publishedAt": "2026-11-26T23:55:23.000Z",
-        "fonte": "Canal Rural",
-        "relevancia": 8
-      },
-      {
-        "title": "Boi gordo tem preços firmes em algumas praças; veja os números do mercado do dia",
-        "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-tem-precos-firmes-em-algumas-pracas-veja-os-numeros-do-mercado-do-dia/",
-        "summary": "A expectativa, segundo consultoria, é de maior demanda na primeira quinzena de dezembro, impulsionada pelo pagamento do 13º salário O post Boi gordo tem preços firmes em algumas praças; veja os números do mercado do dia ",
-        "image": "https://imagens-cdn.canalrural.com.br/wp-content/uploads/boi-gordo-mt.jpg",
-        "publishedAt": "2026-11-26T22:49:27.000Z",
         "fonte": "Canal Rural",
         "relevancia": 8
       }
@@ -56,8 +56,8 @@
     "feed": "https://www.embrapa.br/noticias-rss",
     "noticias": [
       {
-        "title": "Bioanálise de Solos vence troféu Seriema 2026 na categoria Inovação",
-        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150674936/bioanalise-de-solos-vence-trofeu-seriema-2026-na-categoria-inovacao",
+        "title": "Bioanálise de Solos conquista troféu Seriema 2026 na categoria Inovação",
+        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150674936/bioanalise-de-solos-conquista-trofeu-seriema-2026-na-categoria-inovacao",
         "summary": "Pesquisa, Desenvolvimento e Inovação",
         "image": "https://www.embrapa.br/documents/d/cerrados/novo-jpg?download=true",
         "publishedAt": "2026-11-28T12:00:00.000Z",
@@ -65,29 +65,29 @@
         "tags": [
           "Pesquisa, Desenvolvimento e Inovação"
         ],
-        "relevancia": 3
+        "relevancia": 1
       },
       {
         "title": "Acordo operacionaliza unidade para pesquisa em agricultura espacial",
         "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150642742/acordo-operacionaliza-unidade-para-pesquisa-em-agricultura-espacial",
         "summary": "",
-        "image": "https://www.embrapa.br/image/journal/article?img_id=150642743&t=1795814066530",
+        "image": "https://www.embrapa.br/image/journal/article?img_id=150642743&t=1795823538125",
         "publishedAt": "2026-11-27T12:00:00.000Z",
         "fonte": "Embrapa",
         "tags": [],
-        "relevancia": 1
+        "relevancia": 0
       },
       {
         "title": "Secretária nacional de Aquicultura conhece equipes e estruturas de pesquisa em SE",
         "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150640594/secretaria-nacional-de-aquicultura-conhece-equipes-e-estruturas-de-pesquisa-em-se",
         "summary": "Pesca e aquicultura",
-        "image": "https://www.embrapa.br/image/journal/article?img_id=150640595&t=1795809791982",
+        "image": "https://www.embrapa.br/image/journal/article?img_id=150640595&t=1795971602363",
         "publishedAt": "2026-11-27T12:00:00.000Z",
         "fonte": "Embrapa",
         "tags": [
           "Pesca e aquicultura"
         ],
-        "relevancia": 1
+        "relevancia": 0
       },
       {
         "title": "Embrapa lança curso on-line sobre o uso de dados da cadeia produtiva do trigo",
@@ -103,7 +103,7 @@
           "Transferência de Tecnologia",
           "Gestão ambiental e territorial"
         ],
-        "relevancia": 1
+        "relevancia": 0
       },
       {
         "title": "Oficina ensina técnicas de desidratação para agregar valor a produtos agroflorestais",
@@ -113,11 +113,20 @@
         "publishedAt": "2026-11-27T12:00:00.000Z",
         "fonte": "Embrapa",
         "tags": [],
-        "relevancia": 1
+        "relevancia": 0
       }
     ]
   },
   "noticias": [
+    {
+      "title": "Boi gordo fecha novembro em alta e 13º salário deve aquecer demanda por carne bovina em dezembro",
+      "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-registra-valorizacao-em-novembro-e-consultoria-mantem-perspectiva-positiva-para-dezembro/",
+      "summary": "Segundo consultoria, o pagamento do 13º salário e as festas de fim de ano devem favorecer o consumo de carne bovina e sustentar o mercado em dezembro O post Boi gordo fecha novembro em alta e 13º salário deve aquecer dem",
+      "image": "https://imagens-cdn.canalrural.com.br/2024/10/sAn0leu0-semagro-ms-02.jpg",
+      "publishedAt": "2026-11-28T21:08:40.000Z",
+      "fonte": "Canal Rural",
+      "relevancia": 17
+    },
     {
       "title": "Arroba do boi gordo tem ligeira queda em São Paulo; veja cotações pelo país",
       "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-tem-ligeira-queda-em-sao-paulo-veja-cotacoes-pelo-pais/",
@@ -125,7 +134,7 @@
       "image": "https://imagens-cdn.canalrural.com.br/2024/10/eTAiN8Lp-nelore-boi-gordo-gado.jpg",
       "publishedAt": "2026-11-27T13:19:41.000Z",
       "fonte": "Canal Rural",
-      "relevancia": 13
+      "relevancia": 12
     },
     {
       "title": "Brasil deve ampliar liderança mundial nas exportações de carne bovina em 2027, aponta pesquisa",
@@ -134,7 +143,16 @@
       "image": "https://imagens-cdn.canalrural.com.br/wp-content/uploads/carneMapa.jpeg",
       "publishedAt": "2026-11-28T14:22:12.000Z",
       "fonte": "Canal Rural",
-      "relevancia": 12
+      "relevancia": 10
+    },
+    {
+      "title": "Pastagem degradada? Veja como financiar a recuperação da área",
+      "link": "https://www.canalrural.com.br/pecuaria/pastagem-degradada-veja-como-financiar-a-recuperacao-da-area/",
+      "summary": "Crédito rural oferece alternativas para reformar pastos e melhorar a produtividade da pecuária; taxas de juros e prazos variam conforme a linha escolhida O post Pastagem degradada? Veja como financiar a recuperação da ár",
+      "image": "https://imagens-cdn.canalrural.com.br/wp-content/uploads/pastagens-degradadas-pastagem-degradada.jpg",
+      "publishedAt": "2026-11-28T20:49:58.000Z",
+      "fonte": "Canal Rural",
+      "relevancia": 8
     },
     {
       "title": "Boi gordo: negócios ficam travados, mas preços seguem firmes no Brasil",
@@ -142,24 +160,6 @@
       "summary": "Mercado físico registra estabilidade na maioria das praças, enquanto expectativa para dezembro é de melhora do consumo com o pagamento do 13º salário O post Boi gordo: negócios ficam travados, mas preços seguem firmes no",
       "image": "https://imagens-cdn.canalrural.com.br/2024/10/c0G9b2RR-Captura-de-Tela-2018-06-21-às-13.43.20.png",
       "publishedAt": "2026-11-27T22:24:27.000Z",
-      "fonte": "Canal Rural",
-      "relevancia": 10
-    },
-    {
-      "title": "Boi gordo perde força após sequência de altas e mercado entra em fase de consolidação, aponta analista",
-      "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-perde-forca-apos-sequencia-de-altas-e-mercado-entra-em-fase-de-consolidacao-aponta-analista/",
-      "summary": "Preços encontram resistência com escalas de abate mais longas, restrição de crédito e pressão dos compradores internacionais O post Boi gordo perde força após sequência de altas e mercado entra em fase de consolidação, a",
-      "image": "https://imagens-cdn.canalrural.com.br/2024/10/tkcEmI31-boi-gordo.jpg",
-      "publishedAt": "2026-11-26T23:55:23.000Z",
-      "fonte": "Canal Rural",
-      "relevancia": 8
-    },
-    {
-      "title": "Boi gordo tem preços firmes em algumas praças; veja os números do mercado do dia",
-      "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-tem-precos-firmes-em-algumas-pracas-veja-os-numeros-do-mercado-do-dia/",
-      "summary": "A expectativa, segundo consultoria, é de maior demanda na primeira quinzena de dezembro, impulsionada pelo pagamento do 13º salário O post Boi gordo tem preços firmes em algumas praças; veja os números do mercado do dia ",
-      "image": "https://imagens-cdn.canalrural.com.br/wp-content/uploads/boi-gordo-mt.jpg",
-      "publishedAt": "2026-11-26T22:49:27.000Z",
       "fonte": "Canal Rural",
       "relevancia": 8
     }
