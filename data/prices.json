@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-11-29T19:38:36.161Z",
+  "atualizado_em": "2026-12-03T14:00:21.882Z",
   "fonte": "CEPEA/ESALQ · NoticiasAgricolas · Scot Consultoria",
   "licenca": "CC-BY-4.0 · atribuicao AgroDoc AI",
-  "referencia_cepea_sp": 392,
+  "referencia_cepea_sp": 395,
   "media_nacional": {
-    "preco_arroba": 379.63
+    "preco_arroba": 381.91
   },
   "estados": [
     {
@@ -24,6 +24,14 @@
       "praca": "SP"
     },
     {
+      "uf": "RJ",
+      "nome": "Rio de Janeiro",
+      "regiao": "Sudeste",
+      "preco_arroba": 398.95,
+      "origem": "estimado",
+      "praca": "estimativa regional (Sudeste)"
+    },
+    {
       "uf": "MG",
       "nome": "Minas Gerais",
       "regiao": "Sudeste",
@@ -32,12 +40,12 @@
       "praca": "MG"
     },
     {
-      "uf": "RJ",
-      "nome": "Rio de Janeiro",
-      "regiao": "Sudeste",
-      "preco_arroba": 395.92,
-      "origem": "estimado",
-      "praca": "estimativa regional (Sudeste)"
+      "uf": "MS",
+      "nome": "Mato Grosso do Sul",
+      "regiao": "Centro-Oeste",
+      "preco_arroba": 395,
+      "origem": "api",
+      "praca": "MS"
     },
     {
       "uf": "PA",
@@ -56,18 +64,10 @@
       "praca": "GO"
     },
     {
-      "uf": "MS",
-      "nome": "Mato Grosso do Sul",
-      "regiao": "Centro-Oeste",
-      "preco_arroba": 392,
-      "origem": "api",
-      "praca": "MS"
-    },
-    {
       "uf": "TO",
       "nome": "Tocantins",
       "regiao": "Norte",
-      "preco_arroba": 390,
+      "preco_arroba": 392,
       "origem": "api",
       "praca": "TO"
     },
@@ -75,7 +75,7 @@
       "uf": "ES",
       "nome": "Espírito Santo",
       "regiao": "Sudeste",
-      "preco_arroba": 388.08,
+      "preco_arroba": 391.05,
       "origem": "estimado",
       "praca": "estimativa regional (Sudeste)"
     },
@@ -83,7 +83,7 @@
       "uf": "SC",
       "nome": "Santa Catarina",
       "regiao": "Sul",
-      "preco_arroba": 388.08,
+      "preco_arroba": 391.05,
       "origem": "estimado",
       "praca": "estimativa regional (Sul)"
     },
@@ -91,31 +91,31 @@
       "uf": "MT",
       "nome": "Mato Grosso",
       "regiao": "Centro-Oeste",
-      "preco_arroba": 385,
+      "preco_arroba": 388,
       "origem": "api",
       "praca": "MT"
-    },
-    {
-      "uf": "RO",
-      "nome": "Rondônia",
-      "regiao": "Norte",
-      "preco_arroba": 385,
-      "origem": "api",
-      "praca": "RO"
     },
     {
       "uf": "RS",
       "nome": "Rio Grande do Sul",
       "regiao": "Sul",
-      "preco_arroba": 384.16,
+      "preco_arroba": 387.1,
       "origem": "estimado",
       "praca": "estimativa regional (Sul)"
+    },
+    {
+      "uf": "RO",
+      "nome": "Rondônia",
+      "regiao": "Norte",
+      "preco_arroba": 387,
+      "origem": "api",
+      "praca": "RO"
     },
     {
       "uf": "DF",
       "nome": "Distrito Federal",
       "regiao": "Centro-Oeste",
-      "preco_arroba": 380.24,
+      "preco_arroba": 383.15,
       "origem": "estimado",
       "praca": "estimativa regional (Centro-Oeste)"
     },
@@ -123,7 +123,7 @@
       "uf": "BA",
       "nome": "Bahia",
       "regiao": "Nordeste",
-      "preco_arroba": 376.32,
+      "preco_arroba": 379.2,
       "origem": "estimado",
       "praca": "estimativa regional (Nordeste)"
     },
@@ -131,7 +131,7 @@
       "uf": "PE",
       "nome": "Pernambuco",
       "regiao": "Nordeste",
-      "preco_arroba": 372.4,
+      "preco_arroba": 375.25,
       "origem": "estimado",
       "praca": "estimativa regional (Nordeste)"
     },
@@ -139,7 +139,7 @@
       "uf": "AL",
       "nome": "Alagoas",
       "regiao": "Nordeste",
-      "preco_arroba": 368.48,
+      "preco_arroba": 371.3,
       "origem": "estimado",
       "praca": "estimativa regional (Nordeste)"
     },
@@ -147,7 +147,7 @@
       "uf": "CE",
       "nome": "Ceará",
       "regiao": "Nordeste",
-      "preco_arroba": 368.48,
+      "preco_arroba": 371.3,
       "origem": "estimado",
       "praca": "estimativa regional (Nordeste)"
     },
@@ -155,7 +155,7 @@
       "uf": "MA",
       "nome": "Maranhão",
       "regiao": "Nordeste",
-      "preco_arroba": 368.48,
+      "preco_arroba": 371.3,
       "origem": "estimado",
       "praca": "estimativa regional (Nordeste)"
     },
@@ -163,7 +163,7 @@
       "uf": "PB",
       "nome": "Paraíba",
       "regiao": "Nordeste",
-      "preco_arroba": 368.48,
+      "preco_arroba": 371.3,
       "origem": "estimado",
       "praca": "estimativa regional (Nordeste)"
     },
@@ -171,7 +171,7 @@
       "uf": "RN",
       "nome": "Rio Grande do Norte",
       "regiao": "Nordeste",
-      "preco_arroba": 368.48,
+      "preco_arroba": 371.3,
       "origem": "estimado",
       "praca": "estimativa regional (Nordeste)"
     },
@@ -179,7 +179,7 @@
       "uf": "SE",
       "nome": "Sergipe",
       "regiao": "Nordeste",
-      "preco_arroba": 368.48,
+      "preco_arroba": 371.3,
       "origem": "estimado",
       "praca": "estimativa regional (Nordeste)"
     },
@@ -187,7 +187,7 @@
       "uf": "AC",
       "nome": "Acre",
       "regiao": "Norte",
-      "preco_arroba": 364.56,
+      "preco_arroba": 367.35,
       "origem": "estimado",
       "praca": "estimativa regional (Norte)"
     },
@@ -195,7 +195,7 @@
       "uf": "AM",
       "nome": "Amazonas",
       "regiao": "Norte",
-      "preco_arroba": 364.56,
+      "preco_arroba": 367.35,
       "origem": "estimado",
       "praca": "estimativa regional (Norte)"
     },
@@ -203,7 +203,7 @@
       "uf": "PI",
       "nome": "Piauí",
       "regiao": "Nordeste",
-      "preco_arroba": 364.56,
+      "preco_arroba": 367.35,
       "origem": "estimado",
       "praca": "estimativa regional (Nordeste)"
     },
@@ -211,7 +211,7 @@
       "uf": "AP",
       "nome": "Amapá",
       "regiao": "Norte",
-      "preco_arroba": 360.64,
+      "preco_arroba": 363.4,
       "origem": "estimado",
       "praca": "estimativa regional (Norte)"
     },
@@ -219,7 +219,7 @@
       "uf": "RR",
       "nome": "Roraima",
       "regiao": "Norte",
-      "preco_arroba": 356.72,
+      "preco_arroba": 359.45,
       "origem": "estimado",
       "praca": "estimativa regional (Norte)"
     }
