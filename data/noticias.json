@@ -1,9 +1,27 @@
 {
-  "atualizado_em": "2026-12-15T09:01:04.871Z",
+  "atualizado_em": "2026-12-16T05:19:47.645Z",
   "canal_rural": {
     "fonte": "Canal Rural · RSS pecuária",
     "feed": "https://www.canalrural.com.br/pecuaria/feed/",
     "noticias": [
+      {
+        "title": "Arroba do boi gordo tem mais um dia de baixa diante de escalas de abate confortáveis",
+        "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-tem-mais-um-dia-de-baixa-diante-de-escalas-de-abate-confortaveis/",
+        "summary": "Oferta de animais terminados segue curta diante da retenção de fêmeas, diz analista de Safras & Mercado O post Arroba do boi gordo tem mais um dia de baixa diante de escalas de abate confortáveis apareceu primeiro em Can",
+        "image": "https://imagens-cdn.canalrural.com.br/2025/09/arroba-boi-gordo-precos-queda.jpg",
+        "publishedAt": "2026-12-15T22:40:20.000Z",
+        "fonte": "Canal Rural",
+        "relevancia": 16
+      },
+      {
+        "title": "Arroba do boi gordo inicia a semana em queda em SP, aponta Cepea",
+        "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-inicia-a-semana-em-queda-em-sp-aponta-cepea/",
+        "summary": "Nesta segunda-feira (14), o Indicador do Boi Gordo Cepea/Esalq/USP fechou a R$ 394,55 por arroba, com queda de 0,11% O post Arroba do boi gordo inicia a semana em queda em SP, aponta Cepea apareceu primeiro em Canal Rura",
+        "image": "https://imagens-cdn.canalrural.com.br/2023/12/boi-gordo-giro-do-boi.jpg",
+        "publishedAt": "2026-12-15T12:33:12.000Z",
+        "fonte": "Canal Rural",
+        "relevancia": 15
+      },
       {
         "title": "Arroba do boi gordo: veja como os preços inauguraram a semana",
         "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-veja-como-os-precos-inauguraram-a-semana/",
@@ -11,16 +29,16 @@
         "image": "https://imagens-cdn.canalrural.com.br/wp-content/uploads/boi-1.jpg",
         "publishedAt": "2026-12-14T22:01:25.000Z",
         "fonte": "Canal Rural",
-        "relevancia": 15
+        "relevancia": 13
       },
       {
-        "title": "Boi gordo chega à metade de dezembro com queda acumulada de 0,78%, aponta Cepea",
-        "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-chega-a-metade-de-dezembro-com-queda-acumulada-de-078-aponta-cepea/",
-        "summary": "Arroba fechou a última sexta-feira cotada a R$ 395, enquanto frigoríficos mantêm escalas de abate alongadas e negociações perdem ritmo O post Boi gordo chega à metade de dezembro com queda acumulada de 0,78%, aponta Cepe",
-        "image": "https://imagens-cdn.canalrural.com.br/2026/11/Boi.jpeg",
-        "publishedAt": "2026-12-14T12:49:53.000Z",
+        "title": "Indústria de carne bovina deve se adaptar mais facilmente à escala 5×2, diz analista",
+        "link": "https://www.canalrural.com.br/pecuaria/industria-de-carne-bovina-deve-se-adaptar-mais-facilmente-a-escala-5x2-diz-analista/",
+        "summary": "Menor quantidade de animais para abate por conta da virada de ciclo pode ajudar frigoríficos a traçarem estratégias de jornada de seus colaboradores O post Indústria de carne bovina deve se adaptar mais facilmente à esca",
+        "image": "https://imagens-cdn.canalrural.com.br/2023/10/carne-vermelha-fresca-e-trabalhador-de-acougue-trabalhando-em-segundo-plano.jpg",
+        "publishedAt": "2026-12-15T22:14:33.000Z",
         "fonte": "Canal Rural",
-        "relevancia": 15
+        "relevancia": 10
       },
       {
         "title": "Receita com exportação de carne bovina sobe 2,7% em novembro, diz Abrafrigo",
@@ -29,25 +47,7 @@
         "image": "https://imagens-cdn.canalrural.com.br/2026/10/china-suspende-importacoes-de-carne-bovina-de-unidade-da-mbrf-em-promissao.png",
         "publishedAt": "2026-12-14T19:47:45.000Z",
         "fonte": "Canal Rural",
-        "relevancia": 12
-      },
-      {
-        "title": "Carne bovina: Brasil tem receita recorde mesmo com queda nos embarques, aponta Abrafrigo",
-        "link": "https://www.canalrural.com.br/pecuaria/carne-bovina-brasil-tem-receita-recorde-mesmo-com-queda-nos-embarques-aponta-abrafrigo/",
-        "summary": "Valorização dos preços internacionais e avanço das vendas para os Estados Unidos compensam parte das perdas no mercado chinês O post Carne bovina: Brasil tem receita recorde mesmo com queda nos embarques, aponta Abrafrig",
-        "image": "https://imagens-cdn.canalrural.com.br/2026/01/cropped-flesh-3139641_1280.jpg",
-        "publishedAt": "2026-12-14T13:17:11.000Z",
-        "fonte": "Canal Rural",
-        "relevancia": 11
-      },
-      {
-        "title": "Escalas de abate e de trabalho 5×2 contribuem para queda da arroba do boi",
-        "link": "https://www.canalrural.com.br/pecuaria/escalas-de-abate-e-de-trabalho-5x2-contribuem-para-queda-da-arroba-do-boi/",
-        "summary": "Indústria tende a reduzir os dias de produção na reta final do ano por mudanças na jornada de trabalho, avalia analista de Safras & Mercado O post Escalas de abate e de trabalho 5×2 contribuem para queda da arroba do boi",
-        "image": "https://imagens-cdn.canalrural.com.br/2024/10/cVxPzzI3-boi-gordo-2.jpg",
-        "publishedAt": "2026-12-13T20:39:29.000Z",
-        "fonte": "Canal Rural",
-        "relevancia": 8
+        "relevancia": 10
       }
     ]
   },
@@ -56,62 +56,76 @@
     "feed": "https://www.embrapa.br/noticias-rss",
     "noticias": [
       {
-        "title": "Embrapa analisa quatro décadas de pesquisas sobre pesca no Brasil",
-        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151421438/embrapa-analisa-quatro-decadas-de-pesquisas-sobre-pesca-no-brasil",
-        "summary": "Pesca e aquicultura",
-        "image": "https://www.embrapa.br/documents/1355321/0/pescador+jefferson.jpg/6527e4b6-3fb4-354f-4e91-cad556adb03f?version=1.0&t=1797280798204",
-        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "title": "Premiações científicas reforçam trabalho conjunto entre pesquisadores e bolsistas",
+        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151470237/premiacoes-cientificas-reforcam-trabalho-conjunto-entre-pesquisadores-e-bolsistas",
+        "summary": "",
+        "image": "https://www.embrapa.br/image/journal/article?img_id=151470238&t=1797363947250",
+        "publishedAt": "2026-12-15T12:00:00.000Z",
         "fonte": "Embrapa",
-        "tags": [
-          "Pesca e aquicultura"
-        ],
+        "tags": [],
         "relevancia": 3
       },
       {
-        "title": "Bioeconomia e inovação: especialistas debatem futuro produtivo de Sergipe",
-        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151416238/bioeconomia-e-inovacao-especialistas-debatem-futuro-produtivo-de-sergipe",
-        "summary": "Pesquisa, Desenvolvimento e Inovação",
-        "image": "https://www.embrapa.br/image/journal/article?img_id=151416239&t=1797273840836",
-        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "title": "Cooperação internacional levou a Embrapa Agroenergia a centros de excelência em pesquisa na Europa",
+        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151468136/cooperacao-internacional-levou-a-embrapa-agroenergia-a-centros-de-excelencia-em-pesquisa-na-europa",
+        "summary": "",
+        "image": "https://www.embrapa.br/image/journal/article?img_id=151468137&t=1797363242610",
+        "publishedAt": "2026-12-15T12:00:00.000Z",
         "fonte": "Embrapa",
-        "tags": [
-          "Pesquisa, Desenvolvimento e Inovação"
-        ],
+        "tags": [],
         "relevancia": 3
       },
       {
-        "title": "Embrapa discute plano para a cafeicultura em Roraima",
-        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151413819/embrapa-discute-plano-para-a-cafeicultura-em-roraima",
+        "title": "Produção de soja em Rondônia continua crescendo e deve alcançar quase três milhões de sacas na safra 2026/2027",
+        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151467934/producao-de-soja-em-rondonia-continua-crescendo-e-deve-alcancar-quase-tres-milhoes-de-sacas-na-safra-20262027",
+        "summary": "",
+        "image": "https://www.embrapa.br/image/journal/article?img_id=151469991&t=1797363726604",
+        "publishedAt": "2026-12-15T12:00:00.000Z",
+        "fonte": "Embrapa",
+        "tags": [],
+        "relevancia": 3
+      },
+      {
+        "title": "Embrapa Agroenergia celebra parcerias com a Petrobras e amplia agenda de inovação em energia renovável",
+        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151467722/embrapa-agroenergia-celebra-parcerias-com-a-petrobras-e-amplia-agenda-de-inovacao-em-energia-renovavel",
+        "summary": "",
+        "image": "https://www.embrapa.br/image/journal/article?img_id=151467723&t=1797362347997",
+        "publishedAt": "2026-12-15T12:00:00.000Z",
+        "fonte": "Embrapa",
+        "tags": [],
+        "relevancia": 3
+      },
+      {
+        "title": "Embrapa Maranhão inicia articulação para pesquisa com café canéfora no sul do estado",
+        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151467608/embrapa-maranhao-inicia-articulacao-para-pesquisa-com-cafe-canefora-no-sul-do-estado",
         "summary": "",
         "image": null,
-        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "publishedAt": "2026-12-15T12:00:00.000Z",
         "fonte": "Embrapa",
         "tags": [],
         "relevancia": 3
-      },
-      {
-        "title": "Embrapa e ABCC assinam acordo para pesquisas com a raça Charolês",
-        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151413763/embrapa-e-abcc-assinam-acordo-para-pesquisas-com-a-raca-charoles",
-        "summary": "",
-        "image": "https://www.embrapa.br/image/journal/article?img_id=151413764&t=1797270750219",
-        "publishedAt": "2026-12-14T12:00:00.000Z",
-        "fonte": "Embrapa",
-        "tags": [],
-        "relevancia": 3
-      },
-      {
-        "title": "Embrapa leva tecnologias, capacitações e debates sobre pecuária leiteira à 75ª Expoapi",
-        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151413622/embrapa-leva-tecnologias-capacitacoes-e-debates-sobre-pecuaria-leiteira-a-75-expoapi",
-        "summary": "",
-        "image": "https://www.embrapa.br/image/journal/article?img_id=151413623&t=1797270713141",
-        "publishedAt": "2026-12-14T12:00:00.000Z",
-        "fonte": "Embrapa",
-        "tags": [],
-        "relevancia": 8
       }
     ]
   },
   "noticias": [
+    {
+      "title": "Arroba do boi gordo tem mais um dia de baixa diante de escalas de abate confortáveis",
+      "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-tem-mais-um-dia-de-baixa-diante-de-escalas-de-abate-confortaveis/",
+      "summary": "Oferta de animais terminados segue curta diante da retenção de fêmeas, diz analista de Safras & Mercado O post Arroba do boi gordo tem mais um dia de baixa diante de escalas de abate confortáveis apareceu primeiro em Can",
+      "image": "https://imagens-cdn.canalrural.com.br/2025/09/arroba-boi-gordo-precos-queda.jpg",
+      "publishedAt": "2026-12-15T22:40:20.000Z",
+      "fonte": "Canal Rural",
+      "relevancia": 16
+    },
+    {
+      "title": "Arroba do boi gordo inicia a semana em queda em SP, aponta Cepea",
+      "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-inicia-a-semana-em-queda-em-sp-aponta-cepea/",
+      "summary": "Nesta segunda-feira (14), o Indicador do Boi Gordo Cepea/Esalq/USP fechou a R$ 394,55 por arroba, com queda de 0,11% O post Arroba do boi gordo inicia a semana em queda em SP, aponta Cepea apareceu primeiro em Canal Rura",
+      "image": "https://imagens-cdn.canalrural.com.br/2023/12/boi-gordo-giro-do-boi.jpg",
+      "publishedAt": "2026-12-15T12:33:12.000Z",
+      "fonte": "Canal Rural",
+      "relevancia": 15
+    },
     {
       "title": "Arroba do boi gordo: veja como os preços inauguraram a semana",
       "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-veja-como-os-precos-inauguraram-a-semana/",
@@ -119,16 +133,16 @@
       "image": "https://imagens-cdn.canalrural.com.br/wp-content/uploads/boi-1.jpg",
       "publishedAt": "2026-12-14T22:01:25.000Z",
       "fonte": "Canal Rural",
-      "relevancia": 15
+      "relevancia": 13
     },
     {
-      "title": "Boi gordo chega à metade de dezembro com queda acumulada de 0,78%, aponta Cepea",
-      "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-chega-a-metade-de-dezembro-com-queda-acumulada-de-078-aponta-cepea/",
-      "summary": "Arroba fechou a última sexta-feira cotada a R$ 395, enquanto frigoríficos mantêm escalas de abate alongadas e negociações perdem ritmo O post Boi gordo chega à metade de dezembro com queda acumulada de 0,78%, aponta Cepe",
-      "image": "https://imagens-cdn.canalrural.com.br/2026/11/Boi.jpeg",
-      "publishedAt": "2026-12-14T12:49:53.000Z",
+      "title": "Indústria de carne bovina deve se adaptar mais facilmente à escala 5×2, diz analista",
+      "link": "https://www.canalrural.com.br/pecuaria/industria-de-carne-bovina-deve-se-adaptar-mais-facilmente-a-escala-5x2-diz-analista/",
+      "summary": "Menor quantidade de animais para abate por conta da virada de ciclo pode ajudar frigoríficos a traçarem estratégias de jornada de seus colaboradores O post Indústria de carne bovina deve se adaptar mais facilmente à esca",
+      "image": "https://imagens-cdn.canalrural.com.br/2023/10/carne-vermelha-fresca-e-trabalhador-de-acougue-trabalhando-em-segundo-plano.jpg",
+      "publishedAt": "2026-12-15T22:14:33.000Z",
       "fonte": "Canal Rural",
-      "relevancia": 15
+      "relevancia": 10
     },
     {
       "title": "Receita com exportação de carne bovina sobe 2,7% em novembro, diz Abrafrigo",
@@ -137,25 +151,7 @@
       "image": "https://imagens-cdn.canalrural.com.br/2026/10/china-suspende-importacoes-de-carne-bovina-de-unidade-da-mbrf-em-promissao.png",
       "publishedAt": "2026-12-14T19:47:45.000Z",
       "fonte": "Canal Rural",
-      "relevancia": 12
-    },
-    {
-      "title": "Carne bovina: Brasil tem receita recorde mesmo com queda nos embarques, aponta Abrafrigo",
-      "link": "https://www.canalrural.com.br/pecuaria/carne-bovina-brasil-tem-receita-recorde-mesmo-com-queda-nos-embarques-aponta-abrafrigo/",
-      "summary": "Valorização dos preços internacionais e avanço das vendas para os Estados Unidos compensam parte das perdas no mercado chinês O post Carne bovina: Brasil tem receita recorde mesmo com queda nos embarques, aponta Abrafrig",
-      "image": "https://imagens-cdn.canalrural.com.br/2026/01/cropped-flesh-3139641_1280.jpg",
-      "publishedAt": "2026-12-14T13:17:11.000Z",
-      "fonte": "Canal Rural",
-      "relevancia": 11
-    },
-    {
-      "title": "Escalas de abate e de trabalho 5×2 contribuem para queda da arroba do boi",
-      "link": "https://www.canalrural.com.br/pecuaria/escalas-de-abate-e-de-trabalho-5x2-contribuem-para-queda-da-arroba-do-boi/",
-      "summary": "Indústria tende a reduzir os dias de produção na reta final do ano por mudanças na jornada de trabalho, avalia analista de Safras & Mercado O post Escalas de abate e de trabalho 5×2 contribuem para queda da arroba do boi",
-      "image": "https://imagens-cdn.canalrural.com.br/2024/10/cVxPzzI3-boi-gordo-2.jpg",
-      "publishedAt": "2026-12-13T20:39:29.000Z",
-      "fonte": "Canal Rural",
-      "relevancia": 8
+      "relevancia": 10
     }
   ],
   "fonte": "Canal Rural · RSS pecuária",
