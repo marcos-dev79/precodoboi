@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-18T16:59:59.123Z",
+  "atualizado_em": "2026-12-19T16:10:29.397Z",
   "fonte": "CEPEA/ESALQ · NoticiasAgricolas · Scot Consultoria",
   "licenca": "CC-BY-4.0 · atribuicao AgroDoc AI",
   "referencia_cepea_sp": 390,
   "media_nacional": {
-    "preco_arroba": 377.81
+    "preco_arroba": 377.74
   },
   "estados": [
     {
@@ -48,14 +48,6 @@
       "praca": "estimativa regional (Sudeste)"
     },
     {
-      "uf": "GO",
-      "nome": "Goiás",
-      "regiao": "Centro-Oeste",
-      "preco_arroba": 390,
-      "origem": "api",
-      "praca": "GO"
-    },
-    {
       "uf": "MS",
       "nome": "Mato Grosso do Sul",
       "regiao": "Centro-Oeste",
@@ -70,6 +62,14 @@
       "preco_arroba": 390,
       "origem": "api",
       "praca": "TO"
+    },
+    {
+      "uf": "GO",
+      "nome": "Goiás",
+      "regiao": "Centro-Oeste",
+      "preco_arroba": 388,
+      "origem": "api",
+      "praca": "GO"
     },
     {
       "uf": "ES",
