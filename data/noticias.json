@@ -1,53 +1,53 @@
 {
-  "atualizado_em": "2026-12-20T16:26:46.466Z",
+  "atualizado_em": "2026-12-22T18:26:01.263Z",
   "canal_rural": {
     "fonte": "Canal Rural · RSS pecuária",
     "feed": "https://www.canalrural.com.br/pecuaria/feed/",
     "noticias": [
       {
-        "title": "Mercado do boi gordo desacelera às vésperas do Natal e arroba recua, aponta Cepea",
-        "link": "https://www.canalrural.com.br/pecuaria/mercado-do-boi-gordo-desacelera-as-vesperas-do-natal-e-arroba-recua-aponta-cepea/",
-        "summary": "Mercado caminha para o encerramento da semana com poucos negócios e relativa estabilidade nos preços O post Mercado do boi gordo desacelera às vésperas do Natal e arroba recua, aponta Cepea apareceu primeiro em Canal Rur",
-        "image": "https://imagens-cdn.canalrural.com.br/2025/12/5.jpg",
-        "publishedAt": "2026-12-18T12:15:40.000Z",
+        "title": "Boi gordo registra leve alta em São Paulo, mas mercado segue lento, aponta Cepea",
+        "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-registra-leve-alta-em-sao-paulo-mas-mercado-segue-lento-aponta-cepea/",
+        "summary": "Arroba fechou a R$ 394,60, com valorização diária de 0,27%; proximidade das festas de fim de ano reduz o ritmo das negociações e dos abate O post Boi gordo registra leve alta em São Paulo, mas mercado segue lento, aponta",
+        "image": "https://imagens-cdn.canalrural.com.br/2026/05/THUMB-YOUTUBE-GIRO-DO-BOI-41.jpg",
+        "publishedAt": "2026-12-22T12:18:53.000Z",
+        "fonte": "Canal Rural",
+        "relevancia": 16
+      },
+      {
+        "title": "Arroba do boi gordo perde valor em 25 das 28 praças acompanhadas pelo Cepea",
+        "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-perde-valor-em-25-das-28-pracas-acompanhadas-pelo-cepea/",
+        "summary": "Escalas de abate alongadas e menor interesse dos frigoríficos pressionam as cotações O post Arroba do boi gordo perde valor em 25 das 28 praças acompanhadas pelo Cepea apareceu primeiro em Canal Rural .",
+        "image": "https://imagens-cdn.canalrural.com.br/2026/07/furto-gado.jpg",
+        "publishedAt": "2026-12-21T12:22:43.000Z",
         "fonte": "Canal Rural",
         "relevancia": 13
       },
       {
-        "title": "Boi gordo: confira os preços da arroba e do mercado atacadista",
-        "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-confira-os-precos-da-arroba-e-do-mercado-atacadista/",
-        "summary": "Escalas de abate seguem posicionadas entre 5 e 10 dias úteis na média nacional, sem necessidade de compras agressivas por parte da indústria O post Boi gordo: confira os preços da arroba e do mercado atacadista apareceu ",
+        "title": "Brasil exportou menos carne bovina em dezembro, mas avançou 21,6% no preço médio",
+        "link": "https://www.canalrural.com.br/pecuaria/brasil-exportou-menos-carne-bovina-em-dezembro-mas-avancou-216-no-preco-medio/",
+        "summary": "Dados da Secex também trazem os números de embarques das proteínas suína e de aves O post Brasil exportou menos carne bovina em dezembro, mas avançou 21,6% no preço médio apareceu primeiro em Canal Rural .",
+        "image": "https://imagens-cdn.canalrural.com.br/2024/12/Hjme0Yh4-food-3298381_1280.jpg",
+        "publishedAt": "2026-12-21T21:50:15.000Z",
+        "fonte": "Canal Rural",
+        "relevancia": 10
+      },
+      {
+        "title": "Boi gordo perde força nos negócios na reta final do ano; veja os preços pelo Brasil",
+        "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-perde-forca-nos-negocios-na-reta-final-do-ano-veja-os-precos-pelo-brasil/",
+        "summary": "Frigoríficos reduzem o ritmo de compras com escalas de abate entre cinco e dez dias úteis, enquanto oferta restrita limita pressão sobre as cotações O post Boi gordo perde força nos negócios na reta final do ano; veja os",
         "image": "https://imagens-cdn.canalrural.com.br/2025/10/boi-gordo-precos-no-Brasil.png",
-        "publishedAt": "2026-12-17T22:43:47.000Z",
+        "publishedAt": "2026-12-20T22:01:00.000Z",
         "fonte": "Canal Rural",
-        "relevancia": 13
+        "relevancia": 7
       },
       {
-        "title": "Preços da arroba do boi gordo hoje: veja como o mercado pecuário se comportou",
-        "link": "https://www.canalrural.com.br/pecuaria/precos-da-arroba-do-boi-gordo-hoje-veja-como-o-mercado-pecuario-se-comportou/",
-        "summary": "Ritmo de negócios começa a ficar mais lento com escalas de trabalho confortáveis O post Preços da arroba do boi gordo hoje: veja como o mercado pecuário se comportou apareceu primeiro em Canal Rural .",
-        "image": "https://imagens-cdn.canalrural.com.br/wp-content/uploads/boi-ruminacao-carbono.jpg",
-        "publishedAt": "2026-12-16T22:40:59.000Z",
+        "title": "Boi gordo: escalas de abate ficam entre cinco e nove dias úteis e mercado tem negociações mais lentas",
+        "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-escalas-de-abate-ficam-entre-cinco-e-nove-dias-uteis-e-mercado-tem-negociacoes-mais-lentas/",
+        "summary": "Indústria mantém compras sem urgência, enquanto festas de fim de ano e redução dos dias de abate devem limitar os negócios O post Boi gordo: escalas de abate ficam entre cinco e nove dias úteis e mercado tem negociações ",
+        "image": "https://imagens-cdn.canalrural.com.br/2025/10/boi-gordo-precos-no-Brasil.png",
+        "publishedAt": "2026-12-18T22:48:51.000Z",
         "fonte": "Canal Rural",
-        "relevancia": 13
-      },
-      {
-        "title": "Capacitação gratuita sobre transferência de embriões bovinos abre inscrições",
-        "link": "https://www.canalrural.com.br/pecuaria/capacitacao-gratuita-sobre-transferencia-de-embrioes-bovinos-abre-inscricoes/",
-        "summary": "Curso do Ministério do Desenvolvimento Agrário e Agricultura Familiar e da Embrapa Gado de Leite tem etapa on-line aberta até 11 de janeiro de 2027. O post Capacitação gratuita sobre transferência de embriões bovinos abr",
-        "image": "https://imagens-cdn.canalrural.com.br/2026/12/capacitacao-gratuita-sobre-transferencia-de-embrioes-bovinos-abre-inscricoes.png",
-        "publishedAt": "2026-12-18T21:06:00.000Z",
-        "fonte": "Canal Rural",
-        "relevancia": 9
-      },
-      {
-        "title": "Seapi firma projeto-piloto para rastreabilidade biométrica de bovinos no RS",
-        "link": "https://www.canalrural.com.br/pecuaria/seapi-firma-projeto-piloto-para-rastreabilidade-biometrica-de-bovinos-no-rs/",
-        "summary": "Termo de cooperação com a QR Cattle prevê prova de conceito em três unidades da secretaria, com validação da Embrapa Pecuária Sul. O post Seapi firma projeto-piloto para rastreabilidade biométrica de bovinos no RS aparec",
-        "image": "https://imagens-cdn.canalrural.com.br/2026/12/missao-da-seapi-visita-estruturas-de-rastreabilidade-e-defesa-animal-nos-estados.png",
-        "publishedAt": "2026-12-17T12:04:08.000Z",
-        "fonte": "Canal Rural",
-        "relevancia": 9
+        "relevancia": 7
       }
     ]
   },
@@ -55,6 +55,28 @@
     "fonte": "Embrapa · notícias",
     "feed": "https://www.embrapa.br/noticias-rss",
     "noticias": [
+      {
+        "title": "O olhar de Eliseu Alves para o futuro da agricultura no Cerrado",
+        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151752971/o-olhar-de-eliseu-alves-para-o-futuro-da-agricultura-no-cerrado",
+        "summary": "Pesquisa, Desenvolvimento e Inovação",
+        "image": "https://www.embrapa.br/documents/d/cerrados/da585cfc-459c-4441-8ea1-c7ae60060c52-copia-png?download=true",
+        "publishedAt": "2026-12-22T12:00:00.000Z",
+        "fonte": "Embrapa",
+        "tags": [
+          "Pesquisa, Desenvolvimento e Inovação"
+        ],
+        "relevancia": 3
+      },
+      {
+        "title": "Embrapa Maranhão prepara área do Campo Experimental Maracanã para a safra 2027",
+        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151749782/embrapa-maranhao-prepara-area-do-campo-experimental-maracana-para-a-safra-2027",
+        "summary": "",
+        "image": "https://www.embrapa.br/image/journal/article?img_id=151749783&t=1797949988258",
+        "publishedAt": "2026-12-22T12:00:00.000Z",
+        "fonte": "Embrapa",
+        "tags": [],
+        "relevancia": 3
+      },
       {
         "title": "Pesquisa apresenta primeiros resultados para a Denominação de Origem dos moscatéis de Farroupilha",
         "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151602296/pesquisa-apresenta-primeiros-resultados-para-a-denominacao-de-origem-dos-moscateis-de-farroupilha",
@@ -88,78 +110,54 @@
           "Pesquisa, Desenvolvimento e Inovação"
         ],
         "relevancia": 0
-      },
-      {
-        "title": "Embrapa contribui para a construção de políticas públicas para a pesca artesanal no Brasil",
-        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151595864/embrapa-contribui-para-a-construcao-de-politicas-publicas-para-a-pesca-artesanal-no-brasil",
-        "summary": "Pesca e aquicultura",
-        "image": "https://www.embrapa.br/image/journal/article?img_id=151595865&t=1797607782491",
-        "publishedAt": "2026-12-18T12:00:00.000Z",
-        "fonte": "Embrapa",
-        "tags": [
-          "Pesca e aquicultura"
-        ],
-        "relevancia": 0
-      },
-      {
-        "title": "Projeto Raízes Agroecológicas inicia ações em prol da soberania alimentar e da agrobiodiversidade na Bolívia",
-        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151595124/projeto-raizes-agroecologicas-inicia-acoes-em-prol-da-soberania-alimentar-e-da-agrobiodiversidade-na-bolivia",
-        "summary": "Agroecologia e produção orgânica",
-        "image": "https://www.embrapa.br/image/journal/article?img_id=151595125&t=1797605202450",
-        "publishedAt": "2026-12-18T12:00:00.000Z",
-        "fonte": "Embrapa",
-        "tags": [
-          "Agroecologia e produção orgânica"
-        ],
-        "relevancia": 0
       }
     ]
   },
   "noticias": [
     {
-      "title": "Mercado do boi gordo desacelera às vésperas do Natal e arroba recua, aponta Cepea",
-      "link": "https://www.canalrural.com.br/pecuaria/mercado-do-boi-gordo-desacelera-as-vesperas-do-natal-e-arroba-recua-aponta-cepea/",
-      "summary": "Mercado caminha para o encerramento da semana com poucos negócios e relativa estabilidade nos preços O post Mercado do boi gordo desacelera às vésperas do Natal e arroba recua, aponta Cepea apareceu primeiro em Canal Rur",
-      "image": "https://imagens-cdn.canalrural.com.br/2025/12/5.jpg",
-      "publishedAt": "2026-12-18T12:15:40.000Z",
+      "title": "Boi gordo registra leve alta em São Paulo, mas mercado segue lento, aponta Cepea",
+      "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-registra-leve-alta-em-sao-paulo-mas-mercado-segue-lento-aponta-cepea/",
+      "summary": "Arroba fechou a R$ 394,60, com valorização diária de 0,27%; proximidade das festas de fim de ano reduz o ritmo das negociações e dos abate O post Boi gordo registra leve alta em São Paulo, mas mercado segue lento, aponta",
+      "image": "https://imagens-cdn.canalrural.com.br/2026/05/THUMB-YOUTUBE-GIRO-DO-BOI-41.jpg",
+      "publishedAt": "2026-12-22T12:18:53.000Z",
+      "fonte": "Canal Rural",
+      "relevancia": 16
+    },
+    {
+      "title": "Arroba do boi gordo perde valor em 25 das 28 praças acompanhadas pelo Cepea",
+      "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-perde-valor-em-25-das-28-pracas-acompanhadas-pelo-cepea/",
+      "summary": "Escalas de abate alongadas e menor interesse dos frigoríficos pressionam as cotações O post Arroba do boi gordo perde valor em 25 das 28 praças acompanhadas pelo Cepea apareceu primeiro em Canal Rural .",
+      "image": "https://imagens-cdn.canalrural.com.br/2026/07/furto-gado.jpg",
+      "publishedAt": "2026-12-21T12:22:43.000Z",
       "fonte": "Canal Rural",
       "relevancia": 13
     },
     {
-      "title": "Boi gordo: confira os preços da arroba e do mercado atacadista",
-      "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-confira-os-precos-da-arroba-e-do-mercado-atacadista/",
-      "summary": "Escalas de abate seguem posicionadas entre 5 e 10 dias úteis na média nacional, sem necessidade de compras agressivas por parte da indústria O post Boi gordo: confira os preços da arroba e do mercado atacadista apareceu ",
+      "title": "Brasil exportou menos carne bovina em dezembro, mas avançou 21,6% no preço médio",
+      "link": "https://www.canalrural.com.br/pecuaria/brasil-exportou-menos-carne-bovina-em-dezembro-mas-avancou-216-no-preco-medio/",
+      "summary": "Dados da Secex também trazem os números de embarques das proteínas suína e de aves O post Brasil exportou menos carne bovina em dezembro, mas avançou 21,6% no preço médio apareceu primeiro em Canal Rural .",
+      "image": "https://imagens-cdn.canalrural.com.br/2024/12/Hjme0Yh4-food-3298381_1280.jpg",
+      "publishedAt": "2026-12-21T21:50:15.000Z",
+      "fonte": "Canal Rural",
+      "relevancia": 10
+    },
+    {
+      "title": "Boi gordo perde força nos negócios na reta final do ano; veja os preços pelo Brasil",
+      "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-perde-forca-nos-negocios-na-reta-final-do-ano-veja-os-precos-pelo-brasil/",
+      "summary": "Frigoríficos reduzem o ritmo de compras com escalas de abate entre cinco e dez dias úteis, enquanto oferta restrita limita pressão sobre as cotações O post Boi gordo perde força nos negócios na reta final do ano; veja os",
       "image": "https://imagens-cdn.canalrural.com.br/2025/10/boi-gordo-precos-no-Brasil.png",
-      "publishedAt": "2026-12-17T22:43:47.000Z",
+      "publishedAt": "2026-12-20T22:01:00.000Z",
       "fonte": "Canal Rural",
-      "relevancia": 13
+      "relevancia": 7
     },
     {
-      "title": "Preços da arroba do boi gordo hoje: veja como o mercado pecuário se comportou",
-      "link": "https://www.canalrural.com.br/pecuaria/precos-da-arroba-do-boi-gordo-hoje-veja-como-o-mercado-pecuario-se-comportou/",
-      "summary": "Ritmo de negócios começa a ficar mais lento com escalas de trabalho confortáveis O post Preços da arroba do boi gordo hoje: veja como o mercado pecuário se comportou apareceu primeiro em Canal Rural .",
-      "image": "https://imagens-cdn.canalrural.com.br/wp-content/uploads/boi-ruminacao-carbono.jpg",
-      "publishedAt": "2026-12-16T22:40:59.000Z",
+      "title": "Boi gordo: escalas de abate ficam entre cinco e nove dias úteis e mercado tem negociações mais lentas",
+      "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-escalas-de-abate-ficam-entre-cinco-e-nove-dias-uteis-e-mercado-tem-negociacoes-mais-lentas/",
+      "summary": "Indústria mantém compras sem urgência, enquanto festas de fim de ano e redução dos dias de abate devem limitar os negócios O post Boi gordo: escalas de abate ficam entre cinco e nove dias úteis e mercado tem negociações ",
+      "image": "https://imagens-cdn.canalrural.com.br/2025/10/boi-gordo-precos-no-Brasil.png",
+      "publishedAt": "2026-12-18T22:48:51.000Z",
       "fonte": "Canal Rural",
-      "relevancia": 13
-    },
-    {
-      "title": "Capacitação gratuita sobre transferência de embriões bovinos abre inscrições",
-      "link": "https://www.canalrural.com.br/pecuaria/capacitacao-gratuita-sobre-transferencia-de-embrioes-bovinos-abre-inscricoes/",
-      "summary": "Curso do Ministério do Desenvolvimento Agrário e Agricultura Familiar e da Embrapa Gado de Leite tem etapa on-line aberta até 11 de janeiro de 2027. O post Capacitação gratuita sobre transferência de embriões bovinos abr",
-      "image": "https://imagens-cdn.canalrural.com.br/2026/12/capacitacao-gratuita-sobre-transferencia-de-embrioes-bovinos-abre-inscricoes.png",
-      "publishedAt": "2026-12-18T21:06:00.000Z",
-      "fonte": "Canal Rural",
-      "relevancia": 9
-    },
-    {
-      "title": "Seapi firma projeto-piloto para rastreabilidade biométrica de bovinos no RS",
-      "link": "https://www.canalrural.com.br/pecuaria/seapi-firma-projeto-piloto-para-rastreabilidade-biometrica-de-bovinos-no-rs/",
-      "summary": "Termo de cooperação com a QR Cattle prevê prova de conceito em três unidades da secretaria, com validação da Embrapa Pecuária Sul. O post Seapi firma projeto-piloto para rastreabilidade biométrica de bovinos no RS aparec",
-      "image": "https://imagens-cdn.canalrural.com.br/2026/12/missao-da-seapi-visita-estruturas-de-rastreabilidade-e-defesa-animal-nos-estados.png",
-      "publishedAt": "2026-12-17T12:04:08.000Z",
-      "fonte": "Canal Rural",
-      "relevancia": 9
+      "relevancia": 7
     }
   ],
   "fonte": "Canal Rural · RSS pecuária",

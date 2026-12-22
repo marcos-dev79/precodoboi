@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-20T16:26:43.550Z",
+  "atualizado_em": "2026-12-22T18:25:58.381Z",
   "fonte": "CEPEA/ESALQ · NoticiasAgricolas · Scot Consultoria",
   "licenca": "CC-BY-4.0 · atribuicao AgroDoc AI",
   "referencia_cepea_sp": 390,
   "media_nacional": {
-    "preco_arroba": 377.74
+    "preco_arroba": 377.63
   },
   "estados": [
     {
@@ -88,14 +88,6 @@
       "praca": "estimativa regional (Sul)"
     },
     {
-      "uf": "MT",
-      "nome": "Mato Grosso",
-      "regiao": "Centro-Oeste",
-      "preco_arroba": 383,
-      "origem": "api",
-      "praca": "MT"
-    },
-    {
       "uf": "RS",
       "nome": "Rio Grande do Sul",
       "regiao": "Sul",
@@ -110,6 +102,14 @@
       "preco_arroba": 382,
       "origem": "api",
       "praca": "RO"
+    },
+    {
+      "uf": "MT",
+      "nome": "Mato Grosso",
+      "regiao": "Centro-Oeste",
+      "preco_arroba": 380,
+      "origem": "api",
+      "praca": "MT"
     },
     {
       "uf": "DF",
