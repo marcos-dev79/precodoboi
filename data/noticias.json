@@ -1,9 +1,27 @@
 {
-  "atualizado_em": "2026-12-22T18:26:01.263Z",
+  "atualizado_em": "2026-12-23T18:20:23.849Z",
   "canal_rural": {
     "fonte": "Canal Rural · RSS pecuária",
     "feed": "https://www.canalrural.com.br/pecuaria/feed/",
     "noticias": [
+      {
+        "title": "Arroba do boi gordo segue em leve queda à espera de novas altas em janeiro",
+        "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-segue-em-leve-queda-a-espera-de-novas-altas-em-janeiro/",
+        "summary": "No mercado atacadista, ambiente de negócios ainda sugere por vendas lentas, com o mercado interno como o ponto fraco da cadeia neste final de ano O post Arroba do boi gordo segue em leve queda à espera de novas altas em ",
+        "image": "https://imagens-cdn.canalrural.com.br/wp-content/uploads/boiada_carne_Pantanal.jpg",
+        "publishedAt": "2026-12-22T22:40:46.000Z",
+        "fonte": "Canal Rural",
+        "relevancia": 16
+      },
+      {
+        "title": "Boi gordo tem estabilidade antes do Natal, mas fêmeas caem no Triângulo Mineiro",
+        "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-tem-estabilidade-antes-do-natal-mas-femeas-caem-no-triangulo-mineiro/",
+        "summary": "Menor participação dos agentes deixou parte dos negócios para a próxima semana; em Três Lagoas (MS), boi gordo teve alta pontual de R$ 5 por arroba O post Boi gordo tem estabilidade antes do Natal, mas fêmeas caem no Tri",
+        "image": "https://imagens-cdn.canalrural.com.br/2024/10/sE5uMovB-boi-gordo.jpg",
+        "publishedAt": "2026-12-23T12:31:25.000Z",
+        "fonte": "Canal Rural",
+        "relevancia": 15
+      },
       {
         "title": "Boi gordo registra leve alta em São Paulo, mas mercado segue lento, aponta Cepea",
         "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-registra-leve-alta-em-sao-paulo-mas-mercado-segue-lento-aponta-cepea/",
@@ -11,43 +29,25 @@
         "image": "https://imagens-cdn.canalrural.com.br/2026/05/THUMB-YOUTUBE-GIRO-DO-BOI-41.jpg",
         "publishedAt": "2026-12-22T12:18:53.000Z",
         "fonte": "Canal Rural",
-        "relevancia": 16
+        "relevancia": 14
       },
       {
-        "title": "Arroba do boi gordo perde valor em 25 das 28 praças acompanhadas pelo Cepea",
-        "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-perde-valor-em-25-das-28-pracas-acompanhadas-pelo-cepea/",
-        "summary": "Escalas de abate alongadas e menor interesse dos frigoríficos pressionam as cotações O post Arroba do boi gordo perde valor em 25 das 28 praças acompanhadas pelo Cepea apareceu primeiro em Canal Rural .",
-        "image": "https://imagens-cdn.canalrural.com.br/2026/07/furto-gado.jpg",
-        "publishedAt": "2026-12-21T12:22:43.000Z",
+        "title": "Venda de sêmen de brangus dispara mais de 35% e deve superar 1 milhão de doses",
+        "link": "https://www.canalrural.com.br/pecuaria/venda-de-semen-de-brangus-dispara-mais-de-35-e-deve-superar-1-milhao-de-doses/",
+        "summary": "Raça ocupa a quarta posição no mercado brasileiro de genética bovina e lidera a comercialização de animais registrados nos leilões de primavera do RS O post Venda de sêmen de brangus dispara mais de 35% e deve superar 1 ",
+        "image": "https://imagens-cdn.canalrural.com.br/2025/06/Brangus_bovinos_01.05.2025.jpg",
+        "publishedAt": "2026-12-23T17:54:41.000Z",
         "fonte": "Canal Rural",
-        "relevancia": 13
+        "relevancia": 8
       },
       {
-        "title": "Brasil exportou menos carne bovina em dezembro, mas avançou 21,6% no preço médio",
-        "link": "https://www.canalrural.com.br/pecuaria/brasil-exportou-menos-carne-bovina-em-dezembro-mas-avancou-216-no-preco-medio/",
-        "summary": "Dados da Secex também trazem os números de embarques das proteínas suína e de aves O post Brasil exportou menos carne bovina em dezembro, mas avançou 21,6% no preço médio apareceu primeiro em Canal Rural .",
-        "image": "https://imagens-cdn.canalrural.com.br/2024/12/Hjme0Yh4-food-3298381_1280.jpg",
-        "publishedAt": "2026-12-21T21:50:15.000Z",
+        "title": "Alta Genetics supera 9 milhões de doses de sêmen vendidas no Brasil em 2026",
+        "link": "https://www.canalrural.com.br/pecuaria/alta-genetics-supera-9-milhoes-de-doses-de-semen-vendidas-no-brasil-em-2026/",
+        "summary": "Empresa registra o maior volume anual de sua operação no país em um mercado de genética bovina em expansão. O post Alta Genetics supera 9 milhões de doses de sêmen vendidas no Brasil em 2026 apareceu primeiro em Canal Ru",
+        "image": "https://imagens-cdn.canalrural.com.br/2026/12/alta-genetics-supera-9-milhoes-de-doses-de-semen-vendidas-no-brasil-em-2026.png",
+        "publishedAt": "2026-12-23T13:09:25.000Z",
         "fonte": "Canal Rural",
-        "relevancia": 10
-      },
-      {
-        "title": "Boi gordo perde força nos negócios na reta final do ano; veja os preços pelo Brasil",
-        "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-perde-forca-nos-negocios-na-reta-final-do-ano-veja-os-precos-pelo-brasil/",
-        "summary": "Frigoríficos reduzem o ritmo de compras com escalas de abate entre cinco e dez dias úteis, enquanto oferta restrita limita pressão sobre as cotações O post Boi gordo perde força nos negócios na reta final do ano; veja os",
-        "image": "https://imagens-cdn.canalrural.com.br/2025/10/boi-gordo-precos-no-Brasil.png",
-        "publishedAt": "2026-12-20T22:01:00.000Z",
-        "fonte": "Canal Rural",
-        "relevancia": 7
-      },
-      {
-        "title": "Boi gordo: escalas de abate ficam entre cinco e nove dias úteis e mercado tem negociações mais lentas",
-        "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-escalas-de-abate-ficam-entre-cinco-e-nove-dias-uteis-e-mercado-tem-negociacoes-mais-lentas/",
-        "summary": "Indústria mantém compras sem urgência, enquanto festas de fim de ano e redução dos dias de abate devem limitar os negócios O post Boi gordo: escalas de abate ficam entre cinco e nove dias úteis e mercado tem negociações ",
-        "image": "https://imagens-cdn.canalrural.com.br/2025/10/boi-gordo-precos-no-Brasil.png",
-        "publishedAt": "2026-12-18T22:48:51.000Z",
-        "fonte": "Canal Rural",
-        "relevancia": 7
+        "relevancia": 8
       }
     ]
   },
@@ -55,6 +55,16 @@
     "fonte": "Embrapa · notícias",
     "feed": "https://www.embrapa.br/noticias-rss",
     "noticias": [
+      {
+        "title": "Projeto Evitar Fogo rende Medalha Amigo do Bombeiro à Embrapa Roraima",
+        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151812791/projeto-evitar-fogo-rende-medalha-amigo-do-bombeiro-a-embrapa-roraima",
+        "summary": "",
+        "image": "https://www.embrapa.br/image/journal/article?img_id=151812792&t=1798045596630",
+        "publishedAt": "2026-12-23T12:00:00.000Z",
+        "fonte": "Embrapa",
+        "tags": [],
+        "relevancia": 3
+      },
       {
         "title": "O olhar de Eliseu Alves para o futuro da agricultura no Cerrado",
         "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151752971/o-olhar-de-eliseu-alves-para-o-futuro-da-agricultura-no-cerrado",
@@ -65,23 +75,23 @@
         "tags": [
           "Pesquisa, Desenvolvimento e Inovação"
         ],
-        "relevancia": 3
+        "relevancia": 1
       },
       {
         "title": "Embrapa Maranhão prepara área do Campo Experimental Maracanã para a safra 2027",
         "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151749782/embrapa-maranhao-prepara-area-do-campo-experimental-maracana-para-a-safra-2027",
         "summary": "",
-        "image": "https://www.embrapa.br/image/journal/article?img_id=151749783&t=1797949988258",
+        "image": "https://www.embrapa.br/image/journal/article?img_id=151749783&t=1797949990924",
         "publishedAt": "2026-12-22T12:00:00.000Z",
         "fonte": "Embrapa",
         "tags": [],
-        "relevancia": 3
+        "relevancia": 1
       },
       {
         "title": "Pesquisa apresenta primeiros resultados para a Denominação de Origem dos moscatéis de Farroupilha",
         "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151602296/pesquisa-apresenta-primeiros-resultados-para-a-denominacao-de-origem-dos-moscateis-de-farroupilha",
         "summary": "",
-        "image": "https://www.embrapa.br/image/journal/article?img_id=151602863&t=1797617397767",
+        "image": "https://www.embrapa.br/image/journal/article?img_id=151602863&t=1797617391343",
         "publishedAt": "2026-12-18T12:00:00.000Z",
         "fonte": "Embrapa",
         "tags": [],
@@ -91,23 +101,11 @@
         "title": "Cultivo de mandioca e abacaxi diversifica agricultura em Abaeté",
         "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151597196/cultivo-de-mandioca-e-abacaxi-diversifica-agricultura-em-abaete",
         "summary": "Transferência de Tecnologia",
-        "image": "https://www.embrapa.br/image/journal/article?img_id=151597519&t=1797609973036",
+        "image": "https://www.embrapa.br/image/journal/article?img_id=151597519&t=1797609976261",
         "publishedAt": "2026-12-18T12:00:00.000Z",
         "fonte": "Embrapa",
         "tags": [
           "Transferência de Tecnologia"
-        ],
-        "relevancia": 0
-      },
-      {
-        "title": "Pesquisa valoriza ingredientes da biodiversidade brasileira na charcutaria sertaneja",
-        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151597273/pesquisa-valoriza-ingredientes-da-biodiversidade-brasileira-na-charcutaria-sertaneja",
-        "summary": "Pesquisa, Desenvolvimento e Inovação",
-        "image": "https://www.embrapa.br/image/journal/article?img_id=151597409&t=1797609582506",
-        "publishedAt": "2026-12-18T12:00:00.000Z",
-        "fonte": "Embrapa",
-        "tags": [
-          "Pesquisa, Desenvolvimento e Inovação"
         ],
         "relevancia": 0
       }
@@ -115,49 +113,49 @@
   },
   "noticias": [
     {
+      "title": "Arroba do boi gordo segue em leve queda à espera de novas altas em janeiro",
+      "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-segue-em-leve-queda-a-espera-de-novas-altas-em-janeiro/",
+      "summary": "No mercado atacadista, ambiente de negócios ainda sugere por vendas lentas, com o mercado interno como o ponto fraco da cadeia neste final de ano O post Arroba do boi gordo segue em leve queda à espera de novas altas em ",
+      "image": "https://imagens-cdn.canalrural.com.br/wp-content/uploads/boiada_carne_Pantanal.jpg",
+      "publishedAt": "2026-12-22T22:40:46.000Z",
+      "fonte": "Canal Rural",
+      "relevancia": 16
+    },
+    {
+      "title": "Boi gordo tem estabilidade antes do Natal, mas fêmeas caem no Triângulo Mineiro",
+      "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-tem-estabilidade-antes-do-natal-mas-femeas-caem-no-triangulo-mineiro/",
+      "summary": "Menor participação dos agentes deixou parte dos negócios para a próxima semana; em Três Lagoas (MS), boi gordo teve alta pontual de R$ 5 por arroba O post Boi gordo tem estabilidade antes do Natal, mas fêmeas caem no Tri",
+      "image": "https://imagens-cdn.canalrural.com.br/2024/10/sE5uMovB-boi-gordo.jpg",
+      "publishedAt": "2026-12-23T12:31:25.000Z",
+      "fonte": "Canal Rural",
+      "relevancia": 15
+    },
+    {
       "title": "Boi gordo registra leve alta em São Paulo, mas mercado segue lento, aponta Cepea",
       "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-registra-leve-alta-em-sao-paulo-mas-mercado-segue-lento-aponta-cepea/",
       "summary": "Arroba fechou a R$ 394,60, com valorização diária de 0,27%; proximidade das festas de fim de ano reduz o ritmo das negociações e dos abate O post Boi gordo registra leve alta em São Paulo, mas mercado segue lento, aponta",
       "image": "https://imagens-cdn.canalrural.com.br/2026/05/THUMB-YOUTUBE-GIRO-DO-BOI-41.jpg",
       "publishedAt": "2026-12-22T12:18:53.000Z",
       "fonte": "Canal Rural",
-      "relevancia": 16
+      "relevancia": 14
     },
     {
-      "title": "Arroba do boi gordo perde valor em 25 das 28 praças acompanhadas pelo Cepea",
-      "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-perde-valor-em-25-das-28-pracas-acompanhadas-pelo-cepea/",
-      "summary": "Escalas de abate alongadas e menor interesse dos frigoríficos pressionam as cotações O post Arroba do boi gordo perde valor em 25 das 28 praças acompanhadas pelo Cepea apareceu primeiro em Canal Rural .",
-      "image": "https://imagens-cdn.canalrural.com.br/2026/07/furto-gado.jpg",
-      "publishedAt": "2026-12-21T12:22:43.000Z",
+      "title": "Venda de sêmen de brangus dispara mais de 35% e deve superar 1 milhão de doses",
+      "link": "https://www.canalrural.com.br/pecuaria/venda-de-semen-de-brangus-dispara-mais-de-35-e-deve-superar-1-milhao-de-doses/",
+      "summary": "Raça ocupa a quarta posição no mercado brasileiro de genética bovina e lidera a comercialização de animais registrados nos leilões de primavera do RS O post Venda de sêmen de brangus dispara mais de 35% e deve superar 1 ",
+      "image": "https://imagens-cdn.canalrural.com.br/2025/06/Brangus_bovinos_01.05.2025.jpg",
+      "publishedAt": "2026-12-23T17:54:41.000Z",
       "fonte": "Canal Rural",
-      "relevancia": 13
+      "relevancia": 8
     },
     {
-      "title": "Brasil exportou menos carne bovina em dezembro, mas avançou 21,6% no preço médio",
-      "link": "https://www.canalrural.com.br/pecuaria/brasil-exportou-menos-carne-bovina-em-dezembro-mas-avancou-216-no-preco-medio/",
-      "summary": "Dados da Secex também trazem os números de embarques das proteínas suína e de aves O post Brasil exportou menos carne bovina em dezembro, mas avançou 21,6% no preço médio apareceu primeiro em Canal Rural .",
-      "image": "https://imagens-cdn.canalrural.com.br/2024/12/Hjme0Yh4-food-3298381_1280.jpg",
-      "publishedAt": "2026-12-21T21:50:15.000Z",
+      "title": "Alta Genetics supera 9 milhões de doses de sêmen vendidas no Brasil em 2026",
+      "link": "https://www.canalrural.com.br/pecuaria/alta-genetics-supera-9-milhoes-de-doses-de-semen-vendidas-no-brasil-em-2026/",
+      "summary": "Empresa registra o maior volume anual de sua operação no país em um mercado de genética bovina em expansão. O post Alta Genetics supera 9 milhões de doses de sêmen vendidas no Brasil em 2026 apareceu primeiro em Canal Ru",
+      "image": "https://imagens-cdn.canalrural.com.br/2026/12/alta-genetics-supera-9-milhoes-de-doses-de-semen-vendidas-no-brasil-em-2026.png",
+      "publishedAt": "2026-12-23T13:09:25.000Z",
       "fonte": "Canal Rural",
-      "relevancia": 10
-    },
-    {
-      "title": "Boi gordo perde força nos negócios na reta final do ano; veja os preços pelo Brasil",
-      "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-perde-forca-nos-negocios-na-reta-final-do-ano-veja-os-precos-pelo-brasil/",
-      "summary": "Frigoríficos reduzem o ritmo de compras com escalas de abate entre cinco e dez dias úteis, enquanto oferta restrita limita pressão sobre as cotações O post Boi gordo perde força nos negócios na reta final do ano; veja os",
-      "image": "https://imagens-cdn.canalrural.com.br/2025/10/boi-gordo-precos-no-Brasil.png",
-      "publishedAt": "2026-12-20T22:01:00.000Z",
-      "fonte": "Canal Rural",
-      "relevancia": 7
-    },
-    {
-      "title": "Boi gordo: escalas de abate ficam entre cinco e nove dias úteis e mercado tem negociações mais lentas",
-      "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-escalas-de-abate-ficam-entre-cinco-e-nove-dias-uteis-e-mercado-tem-negociacoes-mais-lentas/",
-      "summary": "Indústria mantém compras sem urgência, enquanto festas de fim de ano e redução dos dias de abate devem limitar os negócios O post Boi gordo: escalas de abate ficam entre cinco e nove dias úteis e mercado tem negociações ",
-      "image": "https://imagens-cdn.canalrural.com.br/2025/10/boi-gordo-precos-no-Brasil.png",
-      "publishedAt": "2026-12-18T22:48:51.000Z",
-      "fonte": "Canal Rural",
-      "relevancia": 7
+      "relevancia": 8
     }
   ],
   "fonte": "Canal Rural · RSS pecuária",

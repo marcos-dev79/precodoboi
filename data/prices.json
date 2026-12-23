@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-22T18:25:58.381Z",
+  "atualizado_em": "2026-12-23T18:20:20.529Z",
   "fonte": "CEPEA/ESALQ · NoticiasAgricolas · Scot Consultoria",
   "licenca": "CC-BY-4.0 · atribuicao AgroDoc AI",
   "referencia_cepea_sp": 390,
   "media_nacional": {
-    "preco_arroba": 377.63
+    "preco_arroba": 377.33
   },
   "estados": [
     {
@@ -14,14 +14,6 @@
       "preco_arroba": 403,
       "origem": "api",
       "praca": "PR"
-    },
-    {
-      "uf": "PA",
-      "nome": "Pará",
-      "regiao": "Norte",
-      "preco_arroba": 398,
-      "origem": "api",
-      "praca": "PA"
     },
     {
       "uf": "SP",
@@ -38,6 +30,14 @@
       "preco_arroba": 395,
       "origem": "api",
       "praca": "MG"
+    },
+    {
+      "uf": "PA",
+      "nome": "Pará",
+      "regiao": "Norte",
+      "preco_arroba": 395,
+      "origem": "api",
+      "praca": "PA"
     },
     {
       "uf": "RJ",
@@ -59,17 +59,9 @@
       "uf": "TO",
       "nome": "Tocantins",
       "regiao": "Norte",
-      "preco_arroba": 390,
+      "preco_arroba": 387,
       "origem": "api",
       "praca": "TO"
-    },
-    {
-      "uf": "GO",
-      "nome": "Goiás",
-      "regiao": "Centro-Oeste",
-      "preco_arroba": 388,
-      "origem": "api",
-      "praca": "GO"
     },
     {
       "uf": "ES",
@@ -86,6 +78,14 @@
       "preco_arroba": 386.1,
       "origem": "estimado",
       "praca": "estimativa regional (Sul)"
+    },
+    {
+      "uf": "GO",
+      "nome": "Goiás",
+      "regiao": "Centro-Oeste",
+      "preco_arroba": 386,
+      "origem": "api",
+      "praca": "GO"
     },
     {
       "uf": "RS",
