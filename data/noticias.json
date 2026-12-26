@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-23T18:20:23.849Z",
+  "atualizado_em": "2026-12-26T17:02:49.222Z",
   "canal_rural": {
     "fonte": "Canal Rural · RSS pecuária",
     "feed": "https://www.canalrural.com.br/pecuaria/feed/",
     "noticias": [
       {
-        "title": "Arroba do boi gordo segue em leve queda à espera de novas altas em janeiro",
-        "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-segue-em-leve-queda-a-espera-de-novas-altas-em-janeiro/",
-        "summary": "No mercado atacadista, ambiente de negócios ainda sugere por vendas lentas, com o mercado interno como o ponto fraco da cadeia neste final de ano O post Arroba do boi gordo segue em leve queda à espera de novas altas em ",
-        "image": "https://imagens-cdn.canalrural.com.br/wp-content/uploads/boiada_carne_Pantanal.jpg",
-        "publishedAt": "2026-12-22T22:40:46.000Z",
+        "title": "Boi gordo pode começar 2027 com 16% da cota de carne à China comprometida",
+        "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-pode-comecar-2027-com-16-da-cota-de-carne-a-china-comprometida/",
+        "summary": "Cerca de 180 mil toneladas embarcadas pelo Brasil em outubro e novembro de 2026 podem ser contabilizadas no limite do próximo ano, aponta Scot Consultoria O post Boi gordo pode começar 2027 com 16% da cota de carne à Chi",
+        "image": "https://imagens-cdn.canalrural.com.br/2025/08/confinamento_23.02.2024-1.jpg",
+        "publishedAt": "2026-12-25T19:05:00.000Z",
         "fonte": "Canal Rural",
-        "relevancia": 16
+        "relevancia": 12
       },
       {
         "title": "Boi gordo tem estabilidade antes do Natal, mas fêmeas caem no Triângulo Mineiro",
@@ -20,16 +20,16 @@
         "image": "https://imagens-cdn.canalrural.com.br/2024/10/sE5uMovB-boi-gordo.jpg",
         "publishedAt": "2026-12-23T12:31:25.000Z",
         "fonte": "Canal Rural",
-        "relevancia": 15
+        "relevancia": 12
       },
       {
-        "title": "Boi gordo registra leve alta em São Paulo, mas mercado segue lento, aponta Cepea",
-        "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-registra-leve-alta-em-sao-paulo-mas-mercado-segue-lento-aponta-cepea/",
-        "summary": "Arroba fechou a R$ 394,60, com valorização diária de 0,27%; proximidade das festas de fim de ano reduz o ritmo das negociações e dos abate O post Boi gordo registra leve alta em São Paulo, mas mercado segue lento, aponta",
-        "image": "https://imagens-cdn.canalrural.com.br/2026/05/THUMB-YOUTUBE-GIRO-DO-BOI-41.jpg",
-        "publishedAt": "2026-12-22T12:18:53.000Z",
+        "title": "Boi gordo perde força às vésperas do Natal; veja as cotações",
+        "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-perde-forca-as-vesperas-do-natal-veja-as-cotacoes/",
+        "summary": "Mercado registra lentidão nos negócios e recuos em importantes praças pecuárias, enquanto frigoríficos apresentam escalas de abate mais curta O post Boi gordo perde força às vésperas do Natal; veja as cotações apareceu p",
+        "image": "https://imagens-cdn.canalrural.com.br/wp-content/uploads/boi-gordo-mt.jpg",
+        "publishedAt": "2026-12-23T21:53:41.000Z",
         "fonte": "Canal Rural",
-        "relevancia": 14
+        "relevancia": 7
       },
       {
         "title": "Venda de sêmen de brangus dispara mais de 35% e deve superar 1 milhão de doses",
@@ -38,7 +38,7 @@
         "image": "https://imagens-cdn.canalrural.com.br/2025/06/Brangus_bovinos_01.05.2025.jpg",
         "publishedAt": "2026-12-23T17:54:41.000Z",
         "fonte": "Canal Rural",
-        "relevancia": 8
+        "relevancia": 5
       },
       {
         "title": "Alta Genetics supera 9 milhões de doses de sêmen vendidas no Brasil em 2026",
@@ -47,7 +47,7 @@
         "image": "https://imagens-cdn.canalrural.com.br/2026/12/alta-genetics-supera-9-milhoes-de-doses-de-semen-vendidas-no-brasil-em-2026.png",
         "publishedAt": "2026-12-23T13:09:25.000Z",
         "fonte": "Canal Rural",
-        "relevancia": 8
+        "relevancia": 5
       }
     ]
   },
@@ -56,6 +56,64 @@
     "feed": "https://www.embrapa.br/noticias-rss",
     "noticias": [
       {
+        "title": "Prosa Rural - Processo com leveduras nativas aprimora a qualidade dos vinhos Syrah no Semiárido",
+        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151556080/prosa-rural---processo-com-leveduras-nativas-aprimora-a-qualidade-dos-vinhos-syrah-no-semiarido",
+        "summary": "Agroindústria · Biodiversidade · Biotecnologia e biossegurança · Pesquisa, Desenvolvimento e Inovação · Produção vegetal · Transferência de Tecnologia",
+        "image": "https://www.embrapa.br/documents/1355145/0/ED+Syrah+%281%29.jpg/63b36ac6-52be-2b6d-9e1d-dbf834ae1c82?version=1.0&t=1797528262765",
+        "publishedAt": "2026-12-25T12:00:00.000Z",
+        "fonte": "Embrapa",
+        "tags": [
+          "Agroindústria",
+          "Biodiversidade",
+          "Biotecnologia e biossegurança",
+          "Pesquisa, Desenvolvimento e Inovação",
+          "Produção vegetal",
+          "Transferência de Tecnologia"
+        ],
+        "relevancia": 1
+      },
+      {
+        "title": "Embrapa mobiliza parceiros e discute planos para impulsionar cafeicultura em Roraima",
+        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151822552/embrapa-mobiliza-parceiros-e-discute-planos-para-impulsionar-cafeicultura-em-roraima",
+        "summary": "Agricultura familiar · Gestão Estratégica · Melhoramento genético · Pesquisa, Desenvolvimento e Inovação",
+        "image": "https://www.embrapa.br/image/journal/article?img_id=151822553&t=1798068131445",
+        "publishedAt": "2026-12-23T12:00:00.000Z",
+        "fonte": "Embrapa",
+        "tags": [
+          "Agricultura familiar",
+          "Gestão Estratégica",
+          "Melhoramento genético",
+          "Pesquisa, Desenvolvimento e Inovação"
+        ],
+        "relevancia": 0
+      },
+      {
+        "title": "Embrapa Agropecuária Oeste consolida intercâmbio científico e parcerias internacionais em 2026",
+        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151820120/embrapa-agropecuaria-oeste-consolida-intercambio-cientifico-e-parcerias-internacionais-em-2026",
+        "summary": "Gestão Estratégica · Pesquisa, Desenvolvimento e Inovação · Transferência de Tecnologia",
+        "image": "https://www.embrapa.br/documents/1354395/151819192/Visitas_Viagens_Internacionais_2026.png/8bf26d93-0761-47b8-a57a-ea1ba01eef22?version=1.0&t=1798060983813",
+        "publishedAt": "2026-12-23T12:00:00.000Z",
+        "fonte": "Embrapa",
+        "tags": [
+          "Gestão Estratégica",
+          "Pesquisa, Desenvolvimento e Inovação",
+          "Transferência de Tecnologia"
+        ],
+        "relevancia": 0
+      },
+      {
+        "title": "El Niño 2026: Dourados registra maior chuva acumulada do último quadrimestre em 48 anos",
+        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151815486/el-nino-2026-dourados-registra-maior-chuva-acumulada-do-ultimo-quadrimestre-em-48-anos",
+        "summary": "Mudanças climáticas",
+        "image": "https://www.embrapa.br/documents/1354395/151815424/El_Nino_Foto_por_Christiane_Comas.jpeg/bd23a483-e85d-6f1c-58c8-92d26855cfae?version=1.0&t=1798050975749",
+        "publishedAt": "2026-12-23T12:00:00.000Z",
+        "fonte": "Embrapa",
+        "tags": [
+          "Mudanças climáticas"
+        ],
+        "relevancia": 0
+      },
+      {
         "title": "Projeto Evitar Fogo rende Medalha Amigo do Bombeiro à Embrapa Roraima",
         "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151812791/projeto-evitar-fogo-rende-medalha-amigo-do-bombeiro-a-embrapa-roraima",
         "summary": "",
@@ -63,63 +121,19 @@
         "publishedAt": "2026-12-23T12:00:00.000Z",
         "fonte": "Embrapa",
         "tags": [],
-        "relevancia": 3
-      },
-      {
-        "title": "O olhar de Eliseu Alves para o futuro da agricultura no Cerrado",
-        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151752971/o-olhar-de-eliseu-alves-para-o-futuro-da-agricultura-no-cerrado",
-        "summary": "Pesquisa, Desenvolvimento e Inovação",
-        "image": "https://www.embrapa.br/documents/d/cerrados/da585cfc-459c-4441-8ea1-c7ae60060c52-copia-png?download=true",
-        "publishedAt": "2026-12-22T12:00:00.000Z",
-        "fonte": "Embrapa",
-        "tags": [
-          "Pesquisa, Desenvolvimento e Inovação"
-        ],
-        "relevancia": 1
-      },
-      {
-        "title": "Embrapa Maranhão prepara área do Campo Experimental Maracanã para a safra 2027",
-        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151749782/embrapa-maranhao-prepara-area-do-campo-experimental-maracana-para-a-safra-2027",
-        "summary": "",
-        "image": "https://www.embrapa.br/image/journal/article?img_id=151749783&t=1797949990924",
-        "publishedAt": "2026-12-22T12:00:00.000Z",
-        "fonte": "Embrapa",
-        "tags": [],
-        "relevancia": 1
-      },
-      {
-        "title": "Pesquisa apresenta primeiros resultados para a Denominação de Origem dos moscatéis de Farroupilha",
-        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151602296/pesquisa-apresenta-primeiros-resultados-para-a-denominacao-de-origem-dos-moscateis-de-farroupilha",
-        "summary": "",
-        "image": "https://www.embrapa.br/image/journal/article?img_id=151602863&t=1797617391343",
-        "publishedAt": "2026-12-18T12:00:00.000Z",
-        "fonte": "Embrapa",
-        "tags": [],
-        "relevancia": 0
-      },
-      {
-        "title": "Cultivo de mandioca e abacaxi diversifica agricultura em Abaeté",
-        "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151597196/cultivo-de-mandioca-e-abacaxi-diversifica-agricultura-em-abaete",
-        "summary": "Transferência de Tecnologia",
-        "image": "https://www.embrapa.br/image/journal/article?img_id=151597519&t=1797609976261",
-        "publishedAt": "2026-12-18T12:00:00.000Z",
-        "fonte": "Embrapa",
-        "tags": [
-          "Transferência de Tecnologia"
-        ],
         "relevancia": 0
       }
     ]
   },
   "noticias": [
     {
-      "title": "Arroba do boi gordo segue em leve queda à espera de novas altas em janeiro",
-      "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-segue-em-leve-queda-a-espera-de-novas-altas-em-janeiro/",
-      "summary": "No mercado atacadista, ambiente de negócios ainda sugere por vendas lentas, com o mercado interno como o ponto fraco da cadeia neste final de ano O post Arroba do boi gordo segue em leve queda à espera de novas altas em ",
-      "image": "https://imagens-cdn.canalrural.com.br/wp-content/uploads/boiada_carne_Pantanal.jpg",
-      "publishedAt": "2026-12-22T22:40:46.000Z",
+      "title": "Boi gordo pode começar 2027 com 16% da cota de carne à China comprometida",
+      "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-pode-comecar-2027-com-16-da-cota-de-carne-a-china-comprometida/",
+      "summary": "Cerca de 180 mil toneladas embarcadas pelo Brasil em outubro e novembro de 2026 podem ser contabilizadas no limite do próximo ano, aponta Scot Consultoria O post Boi gordo pode começar 2027 com 16% da cota de carne à Chi",
+      "image": "https://imagens-cdn.canalrural.com.br/2025/08/confinamento_23.02.2024-1.jpg",
+      "publishedAt": "2026-12-25T19:05:00.000Z",
       "fonte": "Canal Rural",
-      "relevancia": 16
+      "relevancia": 12
     },
     {
       "title": "Boi gordo tem estabilidade antes do Natal, mas fêmeas caem no Triângulo Mineiro",
@@ -128,16 +142,16 @@
       "image": "https://imagens-cdn.canalrural.com.br/2024/10/sE5uMovB-boi-gordo.jpg",
       "publishedAt": "2026-12-23T12:31:25.000Z",
       "fonte": "Canal Rural",
-      "relevancia": 15
+      "relevancia": 12
     },
     {
-      "title": "Boi gordo registra leve alta em São Paulo, mas mercado segue lento, aponta Cepea",
-      "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-registra-leve-alta-em-sao-paulo-mas-mercado-segue-lento-aponta-cepea/",
-      "summary": "Arroba fechou a R$ 394,60, com valorização diária de 0,27%; proximidade das festas de fim de ano reduz o ritmo das negociações e dos abate O post Boi gordo registra leve alta em São Paulo, mas mercado segue lento, aponta",
-      "image": "https://imagens-cdn.canalrural.com.br/2026/05/THUMB-YOUTUBE-GIRO-DO-BOI-41.jpg",
-      "publishedAt": "2026-12-22T12:18:53.000Z",
+      "title": "Boi gordo perde força às vésperas do Natal; veja as cotações",
+      "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-perde-forca-as-vesperas-do-natal-veja-as-cotacoes/",
+      "summary": "Mercado registra lentidão nos negócios e recuos em importantes praças pecuárias, enquanto frigoríficos apresentam escalas de abate mais curta O post Boi gordo perde força às vésperas do Natal; veja as cotações apareceu p",
+      "image": "https://imagens-cdn.canalrural.com.br/wp-content/uploads/boi-gordo-mt.jpg",
+      "publishedAt": "2026-12-23T21:53:41.000Z",
       "fonte": "Canal Rural",
-      "relevancia": 14
+      "relevancia": 7
     },
     {
       "title": "Venda de sêmen de brangus dispara mais de 35% e deve superar 1 milhão de doses",
@@ -146,7 +160,7 @@
       "image": "https://imagens-cdn.canalrural.com.br/2025/06/Brangus_bovinos_01.05.2025.jpg",
       "publishedAt": "2026-12-23T17:54:41.000Z",
       "fonte": "Canal Rural",
-      "relevancia": 8
+      "relevancia": 5
     },
     {
       "title": "Alta Genetics supera 9 milhões de doses de sêmen vendidas no Brasil em 2026",
@@ -155,7 +169,7 @@
       "image": "https://imagens-cdn.canalrural.com.br/2026/12/alta-genetics-supera-9-milhoes-de-doses-de-semen-vendidas-no-brasil-em-2026.png",
       "publishedAt": "2026-12-23T13:09:25.000Z",
       "fonte": "Canal Rural",
-      "relevancia": 8
+      "relevancia": 5
     }
   ],
   "fonte": "Canal Rural · RSS pecuária",
